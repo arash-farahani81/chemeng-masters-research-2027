@@ -1,0 +1,59 @@
+URL: https://www.b-tu.de/en/chemistry-ms/access-to-the-programme/admission
+
+Admission - BTU Cottbus-Senftenberg 
+× 
+Target groups 
+Schools & Teachers 
+Prospective International Students 
+Students 
+Former students (Alumni) 
+Endow & Fund 
+Media Service - Press 
+Quicklinks 
+Job vacancies 
+Learning languages 
+eLearning 
+Library 
+IT-Services 
+Campus maps 
+Dining Hall Menus 
+Webmail 
+Homepage 
+Close 
+Faculty 2 Study programme 
+                            Chemistry: Materials, Engineering and Sustainability Master of Science (M.Sc.) 
+Admission to the Degree Programme Admission to the Programme is granted on presentation of the admission requirements and taking into account the applicant's academic aptitude as well as the availability of study places. 
+Letter of Admission A letter of admission is issued for admission to the Degree Programme. 
+About Cookies 
+This website uses cookies. There are two types of cookies: The first type supports the basic functionality of our website. The second allows us to improve our content for you by saving and analyzing pseudonymised user data. Since this second type is technically not required to run the website, you can withdraw your consent to those cookies at any time. For more information please visit our pages on data protection . 
+Settings [TODO] 
+Mandatory 
+These cookies are needed for a smooth operation of our website. 
+[TODO] 
+Statistic 
+For statistical reasons, we use the platform Matomo to analyse the user flow with the help of website users‘ pseudonymised data. This allows us to optimize website content. 
+Name 
+Purpose 
+Lifetime 
+Type 
+Provider 
+_pk_id 
+missing translation: trackingobject._pk_id.desc 
+13
+                missing translation: duration.months 
+missing translation: type.cookie_http+html 
+Matomo 
+_pk_ref 
+missing translation: trackingobject._pk_ref.desc 
+6
+                missing translation: duration.months 
+missing translation: type.cookie_http+html 
+Matomo 
+_pk_ses 
+missing translation: trackingobject._pk_ses.desc 
+30
+                missing translation: duration.minutes 
+missing translation: type.cookie_http+html 
+Matomo 
+Accept mandatory Cookies Accept all cookies Save settings 
+× 

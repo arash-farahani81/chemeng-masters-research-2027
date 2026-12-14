@@ -1,0 +1,34 @@
+[
+  {
+    "id": "france-ifp-school-specialized-engineering-master-msc-equivalent-energy-and-proce",
+    "official_admissions_url": "https://www.ifp-school.com/en/programs/terms-and-conditions-admissionprogram-scheduleapprenticeship/application-procedure",
+    "official_program_url": "https://www.ifp-school.com/en/training/specialized-engineering-graduate-degree/energy-and-processes",
+    "program_name": "Energy and Processes",
+    "reason": "Excluded: Not taught in English. The official IFP School program page explicitly states 'Overview Language: French' and 'The lectures are given in French'.",
+    "university_name": "IFP School"
+  },
+  {
+    "id": "france-imt-mines-albi-master-of-science-dipl-me-national-de-master-2-years-maste",
+    "official_admissions_url": "https://candidature.mines-albi.fr/en/",
+    "official_program_url": "https://synapses.mines-albi.fr/",
+    "program_name": "Master BiWEM (Biomass and Waste for Energy and Materials)",
+    "reason": "Excluded: Program no longer offered / inactive at IMT Mines Albi. The input URL (https://synapses.mines-albi.fr/catalogue/2021-2022/diplome/DNM-BIWEM.html) returns HTTP 404; the official SynapseS catalogues for 2023-2024 through 2026-2027 (https://synapses.mines-albi.fr/) do not list BiWEM under Diplôme National de Master (only DET and SMMS); and the official admissions portal (https://candidature.mines-albi.fr/en/) does not list BiWEM.",
+    "university_name": "IMT Mines Albi"
+  },
+  {
+    "id": "france-universit-de-lorraine-eeigm-eusmat-consortium-erasmus-mundus-joint-master",
+    "official_admissions_url": "https://amase-master.net/application/",
+    "official_program_url": "https://www.eusmat.net/international-studies/master/amase/application/application-requirements/",
+    "program_name": "Erasmus Mundus Joint Master in Advanced Materials Science and Engineering (AMASE)",
+    "reason": "Not 100% English at Université de Lorraine (Nancy, France). Official EUSMAT AMASE application requirements state: 'UL – University of Lorraine: French language knowledge at B2 level is requested by the application if selected as Entrance University and has to be demonstrated by any of the following tests: DELF 2 passed, TCF B2' (and at least B1 French if UL is selected as Second University).",
+    "university_name": "Université de Lorraine (EEIGM / EUSMAT Consortium)"
+  },
+  {
+    "id": "france-universit-de-montpellier-mesd-consortium-erasmus-mundus-joint-master-msc",
+    "official_admissions_url": "https://mesd.edu.umontpellier.fr/how-to-apply/",
+    "official_program_url": "https://mesd.edu.umontpellier.fr/",
+    "program_name": "Erasmus Mundus Joint Master in Membrane Engineering for Sustainable Development (MESD)",
+    "reason": "Official MESD portal (mesd.edu.umontpellier.fr) still displays Intake 4 (2026–2028) as 'APPLICATIONS ARE CLOSED' (previous deadline 2026-01-28), with no formal Intake 5 (2027–2029) call or deadline >= 2026-12-27 published as of 2026-12-14.",
+    "university_name": "Université de Montpellier (MESD Consortium)"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "id": "sweden-denmark-kth-royal-institute-of-technology-dtu-nordic-five-tech-joint-doub",
+    "official_admissions_url": "https://www.kth.se/en/studies/master/admissions/how-to-apply-for-masters-studies-1.68487",
+    "official_program_url": "https://www.dtu.dk/english/education/graduate/joint-international-programmes/all-programmes/polymer-technology",
+    "program_name": "Nordic Master in Polymer Technology (N5PolTech)",
+    "reason": "Discontinued: DTU official program page explicitly states 'This programme is no longer accepting students and will not open for applications in the future.' KTH's corresponding programme URL (https://www.kth.se/en/studies/master/polymer-technology) returns HTTP 500 and is no longer open for Autumn 2027 admission.",
+    "university_name": "KTH Royal Institute of Technology / DTU (Nordic Five Tech)"
+  }
+]

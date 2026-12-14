@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "checked_date": "2026-12-13",
+    "cutoff_date": "2026-12-27",
+    "reason": "All major Norwegian public universities have Non-EU/EEA Master's application deadlines for Autumn 2027 on or before 2026-12-01, which is strictly before CUTOFF_DATE (2026-12-27)."
+  },
+  "excluded_institutions": [
+    {
+      "university_name": "Norwegian University of Science and Technology (NTNU)",
+      "country": "Norway",
+      "relevant_programs": [
+        "MSc in Chemical Engineering / Materials Science and Chemical Engineering",
+        "MSc in Biotechnology / Sustainable Chemical Engineering tracks"
+      ],
+      "non_eu_deadline": "2026-12-01",
+      "status": "Excluded - deadline passed (< 2026-12-27)",
+      "official_admissions_url": "https://www.ntnu.edu/studies/admissions/master"
+    },
+    {
+      "university_name": "University of Oslo (UiO)",
+      "country": "Norway",
+      "relevant_programs": [
+        "Master's in Chemistry (Analytical, Biochemistry, Organic, Physical)"
+      ],
+      "non_eu_deadline": "2026-12-01",
+      "status": "Excluded - deadline passed (< 2026-12-27)",
+      "official_admissions_url": "https://www.uio.no/english/studies/admission/master/"
+    },
+    {
+      "university_name": "University of Bergen (UiB)",
+      "country": "Norway",
+      "relevant_programs": [
+        "Master's in Chemistry"
+      ],
+      "non_eu_deadline": "2026-12-01",
+      "status": "Excluded - deadline passed (< 2026-12-27) and restricted non-EU intake",
+      "official_admissions_url": "https://www.uib.no/en/education"
+    },
+    {
+      "university_name": "University of Stavanger (UiS)",
+      "country": "Norway",
+      "relevant_programs": [
+        "MSc in Environmental / Process / Energy Technology"
+      ],
+      "non_eu_deadline": "2026-12-01",
+      "status": "Excluded - deadline passed (< 2026-12-27)",
+      "official_admissions_url": "https://www.uis.no/en/studies"
+    },
+    {
+      "university_name": "Norwegian University of Life Sciences (NMBU)",
+      "country": "Norway",
+      "relevant_programs": [
+        "MSc in Chemistry / Biotechnology / Environmental Sciences"
+      ],
+      "non_eu_deadline": "2026-12-01",
+      "status": "Excluded - deadline passed (< 2026-12-27)",
+      "official_admissions_url": "https://www.nmbu.no/en/studies/admission-masters-programmes-taught-english"
+    },
+    {
+      "university_name": "University of South-Eastern Norway (USN)",
+      "country": "Norway",
+      "relevant_programs": [
+        "MSc in Process, Energy and Environmental Technology"
+      ],
+      "non_eu_deadline": "2026-11-15",
+      "status": "Excluded - deadline passed (< 2026-12-27)",
+      "official_admissions_url": "https://www.usn.no/english/academics/how-to-apply/"
+    }
+  ]
+}

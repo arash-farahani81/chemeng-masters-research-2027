@@ -1,0 +1,50 @@
+[
+  {
+    "id": "netherlands-delft-university-of-technology-tu-delft-msc-120-ects-msc-chemical-en",
+    "official_admissions_url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements/where-did-you-obtain-your-degree",
+    "official_program_url": "https://www.tudelft.nl/en/education/programmes/masters/cheme/msc-chemical-engineering",
+    "program_name": "MSc Chemical Engineering",
+    "reason": "Ineligible under TU Delft's official Iran country-specific admission requirements: \"A Master's degree with a relevant Bachelor's degree with a final cumulative grade point average (CGPA) of 15.0/20 or better. Only having a Bachelor degree does not qualify for admission.\" Applicant holds a BSc only (no Master's degree) and a GPA of 14.7/20 (< 15.0/20).",
+    "university_name": "Delft University of Technology (TU Delft)"
+  },
+  {
+    "id": "netherlands-delft-university-of-technology-tu-delft-msc-120-ects-msc-life-scienc",
+    "official_admissions_url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements/where-did-you-obtain-your-degree",
+    "official_program_url": "https://www.tudelft.nl/en/education/programmes/masters/lst/msc-life-science-and-technology/admission-application",
+    "program_name": "MSc Life Science and Technology",
+    "reason": "Ineligible under TU Delft's official Iran country-specific admission requirements: \"A Master's degree with a relevant Bachelor's degree with a final cumulative grade point average (CGPA) of 15.0/20 or better. Only having a Bachelor degree does not qualify for admission.\" Applicant holds a BSc only (no Master's degree) and a GPA of 14.7/20 (< 15.0/20).",
+    "university_name": "Delft University of Technology (TU Delft)"
+  },
+  {
+    "id": "netherlands-delft-university-of-technology-tu-delft-msc-120-ects-msc-materials-s",
+    "official_admissions_url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements/where-did-you-obtain-your-degree",
+    "official_program_url": "https://www.tudelft.nl/onderwijs/opleidingen/masters/mse/msc-materials-science-engineering",
+    "program_name": "MSc Materials Science and Engineering",
+    "reason": "Ineligible under TU Delft's official Iran country-specific admission requirements: \"A Master's degree with a relevant Bachelor's degree with a final cumulative grade point average (CGPA) of 15.0/20 or better. Only having a Bachelor degree does not qualify for admission.\" Applicant holds a BSc only (no Master's degree) and a GPA of 14.7/20 (< 15.0/20).",
+    "university_name": "Delft University of Technology (TU Delft)"
+  },
+  {
+    "id": "netherlands-delft-university-of-technology-tu-delft-msc-120-ects-msc-sustainable",
+    "official_admissions_url": "https://www.tudelft.nl/en/education/admission-and-application/msc-international-diploma/admission-requirements/where-did-you-obtain-your-degree",
+    "official_program_url": "https://www.tudelft.nl/en/education/programmes/masters/set/msc-sustainable-energy-technology/admission-and-application/admission-and-application-for-international-applicants",
+    "program_name": "MSc Sustainable Energy Technology",
+    "reason": "Ineligible under TU Delft's official Iran country-specific admission requirements: \"A Master's degree with a relevant Bachelor's degree with a final cumulative grade point average (CGPA) of 15.0/20 or better. Only having a Bachelor degree does not qualify for admission.\" Applicant holds a BSc only (no Master's degree) and a GPA of 14.7/20 (< 15.0/20).",
+    "university_name": "Delft University of Technology (TU Delft)"
+  },
+  {
+    "id": "netherlands-eindhoven-university-of-technology-tu-e-msc-120-ects-msc-chemical-en",
+    "official_admissions_url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/master-program/program/chemical-engineering/country/iran",
+    "official_program_url": "https://www.tue.nl/en/education/graduate-school/masters-programs/chemical-engineering",
+    "program_name": "MSc Chemical Engineering",
+    "reason": "Below published Iran-specific CGPA cutoff on TU/e's official admission roadmap for Iran: \"a 4 year Bachelor's degree from an accredited and renowned technical university. - A Cumulative Grade Point Average (CGPA) of at least 15 out of 20.\" Applicant's GPA is 14.7/20 (< 15.0/20). Note: Iranian applicants are exempt from transferring the 100 EUR application fee due to sanctions.",
+    "university_name": "Eindhoven University of Technology (TU/e)"
+  },
+  {
+    "id": "netherlands-eindhoven-university-of-technology-tu-e-msc-120-ects-msc-sustainable",
+    "official_admissions_url": "https://www.tue.nl/en/education/become-a-tue-student/admission-and-enrollment/programtype/master-program/program/sustainable-energy-technology/country/iran",
+    "official_program_url": "https://www.tue.nl/en/education/graduate-school/sustainable-energy-technology-msc",
+    "program_name": "MSc Sustainable Energy Technology",
+    "reason": "Below published Iran-specific CGPA cutoff on TU/e's official admission roadmap for Iran: \"a 4 year Bachelor's degree from an accredited and renowned technical university. - A Cumulative Grade Point Average (CGPA) of at least 15 out of 20.\" Applicant's GPA is 14.7/20 (< 15.0/20). Additionally, subject-related criteria specify a BSc in Mechanical Engineering, Electrical Engineering, or equivalent.",
+    "university_name": "Eindhoven University of Technology (TU/e)"
+  }
+]

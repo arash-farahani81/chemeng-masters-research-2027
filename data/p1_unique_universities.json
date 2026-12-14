@@ -1,0 +1,1018 @@
+[
+  {
+    "university_name": "Aalborg University (AAU)",
+    "country": "Denmark"
+  },
+  {
+    "university_name": "Aalto University",
+    "country": "Finland"
+  },
+  {
+    "university_name": "Aarhus University (AU)",
+    "country": "Denmark"
+  },
+  {
+    "university_name": "AgroParisTech (Coordinator) - Erasmus Mundus Consortium",
+    "country": "France"
+  },
+  {
+    "university_name": "AgroParisTech / Université Paris-Saclay / URCA (Bioceb Consortium)",
+    "country": "France"
+  },
+  {
+    "university_name": "Albstadt-Sigmaringen University (Hochschule Albstadt-Sigmaringen)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Anhalt University of Applied Sciences (Hochschule Anhalt)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Aston University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Atlantic Technological University (ATU)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "Avans University of Applied Sciences",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "BOKU University (University of Natural Resources and Life Sciences, Vienna)",
+    "country": "Austria"
+  },
+  {
+    "university_name": "BTU Cottbus-Senftenberg",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Bielefeld University",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Brock University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Brunel University London",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "CPE Lyon",
+    "country": "France"
+  },
+  {
+    "university_name": "Cardiff University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Carl von Ossietzky University of Oldenburg",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Carleton University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Centrale Lille & Université de Lille",
+    "country": "France"
+  },
+  {
+    "university_name": "Centrale Méditerranée",
+    "country": "France"
+  },
+  {
+    "university_name": "Centrale Nantes",
+    "country": "France"
+  },
+  {
+    "university_name": "Chalmers University of Technology",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "Concordia University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Coventry University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Cranfield University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Dalhousie University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Delft University of Technology (TU Delft)",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "Dublin City University (DCU)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "EPFL (Ecole Polytechnique Federale de Lausanne)",
+    "country": "Switzerland"
+  },
+  {
+    "university_name": "Eindhoven University of Technology (TU/e)",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "Ernst Abbe University of Applied Sciences Jena (EAH Jena)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "FH Münster University of Applied Sciences",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Faculty of Engineering of the University of Porto (FEUP)",
+    "country": "Portugal"
+  },
+  {
+    "university_name": "Faculty of Engineering of the University of Porto (FEUP) & ICBAS",
+    "country": "Portugal"
+  },
+  {
+    "university_name": "Flensburg University of Applied Sciences (Hochschule Flensburg)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Friedrich Schiller University Jena (FSU Jena)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Ghent University (UGent)",
+    "country": "Belgium"
+  },
+  {
+    "university_name": "Ghent University (UGent) / IHE Delft / UCT Prague",
+    "country": "Belgium"
+  },
+  {
+    "university_name": "Grenoble INP & Université de Bordeaux (FAME Consortium)",
+    "country": "France"
+  },
+  {
+    "university_name": "Grenoble INP – Pagora (Université Grenoble Alpes)",
+    "country": "France"
+  },
+  {
+    "university_name": "Grenoble INP – Phelma (Université Grenoble Alpes)",
+    "country": "France"
+  },
+  {
+    "university_name": "Grenoble INP-UGA (Coordinator) - Erasmus Mundus Consortium",
+    "country": "France"
+  },
+  {
+    "university_name": "HAN University of Applied Sciences",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "HES-SO (University of Applied Sciences and Arts Western Switzerland)",
+    "country": "Switzerland"
+  },
+  {
+    "university_name": "HTW Dresden University of Applied Sciences",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Hamburg University of Applied Sciences (HAW Hamburg)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Hamburg University of Technology (TUHH)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Hamm-Lippstadt University of Applied Sciences (HSHL)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Heriot-Watt University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Hochschule Fresenius (Fresenius University of Applied Sciences)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "IFP School",
+    "country": "France"
+  },
+  {
+    "university_name": "IHE Delft Institute for Water Education",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "IHE Delft Institute for Water Education (Coordinator) - Erasmus Mundus Consortium",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "IMT Atlantique",
+    "country": "France"
+  },
+  {
+    "university_name": "IMT Mines Albi",
+    "country": "France"
+  },
+  {
+    "university_name": "INSA Toulouse & Toulouse INP",
+    "country": "France"
+  },
+  {
+    "university_name": "IQS School of Engineering (Universitat Ramon Llull)",
+    "country": "Spain"
+  },
+  {
+    "university_name": "ITECH Lyon",
+    "country": "France"
+  },
+  {
+    "university_name": "Imperial College London",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Instituto Superior Técnico (Técnico Lisboa), University of Lisbon",
+    "country": "Portugal"
+  },
+  {
+    "university_name": "Johannes Kepler University Linz (JKU)",
+    "country": "Austria"
+  },
+  {
+    "university_name": "Justus Liebig University Giessen (JLU)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "KTH Royal Institute of Technology",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "KTH Royal Institute of Technology / DTU (Nordic Five Tech)",
+    "country": "Sweden / Denmark"
+  },
+  {
+    "university_name": "KU Leuven",
+    "country": "Belgium"
+  },
+  {
+    "university_name": "KU Leuven (Coordinator) - Erasmus Mundus Consortium",
+    "country": "Belgium"
+  },
+  {
+    "university_name": "Kaiserslautern University of Applied Sciences (Hochschule Kaiserslautern)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "LUT University",
+    "country": "Finland"
+  },
+  {
+    "university_name": "La Rochelle Université (Coordinator) - EU-CONEXUS Consortium",
+    "country": "France"
+  },
+  {
+    "university_name": "Lakehead University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Laurentian University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Leibniz University Hannover (LUH)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Leiden University",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "Linköping University",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "London South Bank University (LSBU)",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Loughborough University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Luleå University of Technology",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "Lund University",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "MCI | The Entrepreneurial School (Innsbruck)",
+    "country": "Austria"
+  },
+  {
+    "university_name": "Maastricht University",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "Martin Luther University Halle-Wittenberg",
+    "country": "Germany"
+  },
+  {
+    "university_name": "McGill University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "McMaster University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Memorial University of Newfoundland (MUN)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Merseburg University of Applied Sciences (with MLU Halle-Wittenberg)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Mid Sweden University",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "Montanuniversitat Leoben (AMASE Consortium)",
+    "country": "Austria"
+  },
+  {
+    "university_name": "Montanuniversitat Leoben (TU Leoben)",
+    "country": "Austria"
+  },
+  {
+    "university_name": "NOVA School of Science and Technology (NOVA FCT), NOVA University Lisbon",
+    "country": "Portugal"
+  },
+  {
+    "university_name": "Newcastle University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Nordhausen University of Applied Sciences (Hochschule Nordhausen)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "OTH Amberg-Weiden (East Bavarian Technical University of Applied Sciences)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Offenburg University of Applied Sciences (Hochschule Offenburg)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Ontario Tech University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Ontario Tech University (joint with Trent University)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Otto von Guericke University Magdeburg (OVGU)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Politecnico di Milano",
+    "country": "Italy"
+  },
+  {
+    "university_name": "Politecnico di Torino",
+    "country": "Italy"
+  },
+  {
+    "university_name": "Polytech Nantes (Nantes Université)",
+    "country": "France"
+  },
+  {
+    "university_name": "Polytechnic University of Bragança (IPB / UPB)",
+    "country": "Portugal"
+  },
+  {
+    "university_name": "Queen Mary University of London (QMUL)",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Queen's University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Queen's University Belfast (QUB)",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "RPTU Kaiserslautern-Landau",
+    "country": "Germany"
+  },
+  {
+    "university_name": "RWTH Aachen University",
+    "country": "Germany"
+  },
+  {
+    "university_name": "RWTH Aachen University (RWTH International Academy)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Rhine-Waal University of Applied Sciences (Hochschule Rhein-Waal)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Robert Gordon University (RGU)",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Ruhr University Bochum (RUB)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "SRH University",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Sapienza University of Rome",
+    "country": "Italy"
+  },
+  {
+    "university_name": "Saxion University of Applied Sciences",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "Simon Fraser University (SFU)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "South East Technological University (SETU)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "Stockholm University",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "Swansea University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "TH Köln (University of Applied Sciences)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Bergakademie Freiberg",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Berlin / HU Berlin / FU Berlin / University of Potsdam",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Chemnitz",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Clausthal",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Darmstadt",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Dortmund University",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Dortmund University (EUREF-Campus Düsseldorf)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Dresden",
+    "country": "Germany"
+  },
+  {
+    "university_name": "TU Wien (Vienna University of Technology)",
+    "country": "Austria"
+  },
+  {
+    "university_name": "Tampere University",
+    "country": "Finland"
+  },
+  {
+    "university_name": "Technical University of Denmark (DTU)",
+    "country": "Denmark"
+  },
+  {
+    "university_name": "Technical University of Munich (TUM Campus Straubing)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Technical University of Munich (TUM Campus Straubing) & BOKU Vienna",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Technische Hochschule Ingolstadt (THI)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Technische Hochschule Lübeck (TH Lübeck)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Technische Hochschule Mannheim (TH Mannheim)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Technological University Dublin (TU Dublin)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "Technological University of the Shannon (TUS)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "Teesside University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Toronto Metropolitan University (TMU)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Toulouse INP-ENSIACET & INSA Toulouse",
+    "country": "France"
+  },
+  {
+    "university_name": "Trinity College Dublin (TCD)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "Ulm University",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Ulster University",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "Universidad Autónoma de Madrid (Coordinator) - Erasmus Mundus Consortium",
+    "country": "Spain"
+  },
+  {
+    "university_name": "Universitat Autònoma de Barcelona (UAB)",
+    "country": "Spain"
+  },
+  {
+    "university_name": "Universitat Politècnica de Catalunya (UPC)",
+    "country": "Spain"
+  },
+  {
+    "university_name": "Universitat Rovira i Virgili (URV)",
+    "country": "Spain"
+  },
+  {
+    "university_name": "University College Cork (UCC)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "University College Dublin (UCD)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "University College London (UCL)",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Aberdeen",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Alberta",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Algarve (Coordinator) - Erasmus Mundus Consortium",
+    "country": "Portugal"
+  },
+  {
+    "university_name": "University of Amsterdam (UvA) / Vrije Universiteit Amsterdam (VU)",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "University of Antwerp (UAntwerpen)",
+    "country": "Belgium"
+  },
+  {
+    "university_name": "University of Aveiro",
+    "country": "Portugal"
+  },
+  {
+    "university_name": "University of Aveiro (Erasmus Mundus Consortium Partner)",
+    "country": "Portugal"
+  },
+  {
+    "university_name": "University of Bern (UNIBE)",
+    "country": "Switzerland"
+  },
+  {
+    "university_name": "University of Birmingham",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Bologna",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Borås",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "University of Bradford",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Bremen",
+    "country": "Germany"
+  },
+  {
+    "university_name": "University of British Columbia — Okanagan (UBCO)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Calgary",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Cambridge",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Catania",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Edinburgh",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Exeter",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Freiburg",
+    "country": "Germany"
+  },
+  {
+    "university_name": "University of Fribourg (UNIFR)",
+    "country": "Switzerland"
+  },
+  {
+    "university_name": "University of Galway",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "University of Genoa",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Girona (UdG)",
+    "country": "Spain"
+  },
+  {
+    "university_name": "University of Glasgow",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Greenwich",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Groningen (RUG)",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "University of Guelph",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Hohenheim",
+    "country": "Germany"
+  },
+  {
+    "university_name": "University of Huddersfield",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Hull",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Innsbruck (UIBK)",
+    "country": "Austria"
+  },
+  {
+    "university_name": "University of Leeds",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Lille (Coordinator) - Erasmus Mundus Consortium",
+    "country": "France"
+  },
+  {
+    "university_name": "University of Limerick (UL)",
+    "country": "Ireland"
+  },
+  {
+    "university_name": "University of Lincoln",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Liverpool",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Liège (ULiège) – BIOCEB Consortium",
+    "country": "Belgium"
+  },
+  {
+    "university_name": "University of Manchester",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Manitoba",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Naples Federico II",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of New Brunswick (UNB)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Northern British Columbia (UNBC)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Nottingham",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Ottawa",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Oulu",
+    "country": "Finland"
+  },
+  {
+    "university_name": "University of Oviedo (INGENIUM Alliance)",
+    "country": "Spain"
+  },
+  {
+    "university_name": "University of Oxford",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Padova",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Parma",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Pisa",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Poitiers (Coordinator) - Erasmus Mundus Consortium",
+    "country": "France"
+  },
+  {
+    "university_name": "University of Prince Edward Island (UPEI)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Reading",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Regina",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Rennes (Coordinator) - Erasmus Mundus Consortium",
+    "country": "France"
+  },
+  {
+    "university_name": "University of Rome Tor Vergata (Consortium)",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Salento",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Salerno",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Salford",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Salzburg (PLUS)",
+    "country": "Austria"
+  },
+  {
+    "university_name": "University of Salzburg (PLUS) / TU Munich",
+    "country": "Austria"
+  },
+  {
+    "university_name": "University of Saskatchewan (USask)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Sheffield",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of South Wales",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Southampton",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Southern Denmark (SDU)",
+    "country": "Denmark"
+  },
+  {
+    "university_name": "University of Strathclyde",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Stuttgart",
+    "country": "Germany"
+  },
+  {
+    "university_name": "University of Surrey",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Toronto",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Trento",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Trento (Coordinator) - Erasmus Mundus Consortium",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Trieste",
+    "country": "Italy"
+  },
+  {
+    "university_name": "University of Twente (UT)",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "University of Warwick",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Waterloo",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of Windsor",
+    "country": "Canada"
+  },
+  {
+    "university_name": "University of York",
+    "country": "United Kingdom"
+  },
+  {
+    "university_name": "University of Zurich (UZH)",
+    "country": "Switzerland"
+  },
+  {
+    "university_name": "Université Claude Bernard Lyon 1",
+    "country": "France"
+  },
+  {
+    "university_name": "Université Claude Bernard Lyon 1 & INSA Lyon",
+    "country": "France"
+  },
+  {
+    "university_name": "Université PSL (Chimie ParisTech – PSL / MINES Paris – PSL / ESPCI Paris – PSL)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université Paris-Saclay (SERP+ Consortium)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université Paris-Saclay (with CentraleSupélec)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Bordeaux (with UPV/EHU)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Lille & Centrale Lille",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Lorraine (Coordinator) - Erasmus Mundus Consortium",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Lorraine (EEIGM / EUSMAT Consortium)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Lorraine (ENSAIA / ENSTIB / ENSIC)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Montpellier (MESD Consortium)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Pau et des Pays de l'Adour (UPPA)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Rennes",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Rouen Normandie / INSA Rouen Normandie (INGENIUM)",
+    "country": "France"
+  },
+  {
+    "university_name": "Université de Strasbourg (with University of Freiburg)",
+    "country": "France"
+  },
+  {
+    "university_name": "Uppsala University",
+    "country": "Sweden"
+  },
+  {
+    "university_name": "Utrecht University",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "Wageningen University & Research (WUR)",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "Wageningen University / University of Twente / University of Groningen (Wetsus)",
+    "country": "Netherlands"
+  },
+  {
+    "university_name": "Weihenstephan-Triesdorf University of Applied Sciences (HSWT)",
+    "country": "Germany"
+  },
+  {
+    "university_name": "Western University",
+    "country": "Canada"
+  },
+  {
+    "university_name": "York University (Lassonde School of Engineering)",
+    "country": "Canada"
+  },
+  {
+    "university_name": "Åbo Akademi University",
+    "country": "Finland"
+  },
+  {
+    "university_name": "École Centrale de Lyon & Université Claude Bernard Lyon 1",
+    "country": "France"
+  }
+]

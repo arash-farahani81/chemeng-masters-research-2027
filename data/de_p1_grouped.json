@@ -1,0 +1,2064 @@
+[
+  {
+    "university_name": "Albstadt-Sigmaringen University (Hochschule Albstadt-Sigmaringen)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-albstadt-sigmaringen-university-hochschule-albstadt-sigmaringen-m-sc-lif",
+        "city": "Sigmaringen",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HS Albstadt-Sigmaringen official website",
+        "language_status": "100% English (B2 English required; no German required)",
+        "notes": "3 semesters; research-oriented product and process design across pharma, food, cosmetics, and eco-friendly packaging/materials. Accepts 210 ECTS (4-year BSc) with above-average grade (~2.7 German GPA benchmark; 14.7/20 = ~2.59 qualifies). Note: Baden-Württemberg €1,500/semester non-EU tuition fee.",
+        "official_admissions_url": "https://www.hs-albsig.de/en/studieninfos/bewerbung-einschreibung/master/requirements-and-admission",
+        "official_program_url": "https://www.hs-albsig.de/en/studying/degree-programmes/master/life-science-innovation",
+        "program_name": "Life Science Innovation",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Biochemical / Bioprocess Engineering & Biotechnology",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Albstadt-Sigmaringen University (Hochschule Albstadt-Sigmaringen)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: deadline 2027-01-15; Winter 2027/28: deadline 2027-07-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Anhalt University of Applied Sciences (Hochschule Anhalt)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-anhalt-university-of-applied-sciences-hochschule-anhalt-m-sc-molecular-b",
+        "city": "Köthen",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HS Anhalt official website",
+        "language_status": "100% English (C1 English: IELTS 7.0 / TOEFL iBT 95 required; no German required)",
+        "notes": "3 semesters, 90 ECTS; requires 210 ECTS BSc (4-year AUT BSc qualifies) in biotech/pharma/biomedical/related fields (check Chem Eng biotech/bio coursework fit). Direct admission for GPA <= 2.0; GPA > 2.0 undergoes assessment procedure (motivation letter, background, interview). Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.hs-anhalt.de/en/study/your-application",
+        "official_program_url": "https://www.hs-anhalt.de/en/studies/degree-courses/molecular-biotechnology.html",
+        "program_name": "Molecular Biotechnology (MOB)",
+        "province_or_state": "Saxony-Anhalt",
+        "related_discipline_category": "Biochemical / Bioprocess Engineering & Biotechnology",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Anhalt University of Applied Sciences (Hochschule Anhalt)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Non-EU deadline 2027-01-15; Winter 2027/28: 2027-03-15 to 2027-07-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "BTU Cottbus-Senftenberg",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#801-1000 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-btu-cottbus-senftenberg-m-sc-chemistry-materials-engineering-and-sustain",
+        "city": "Cottbus",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (b-tu.de / daad.de)",
+        "language_status": "100% English (TOEFL iBT 79 / IELTS 6.0; no German required)",
+        "notes": "Tuition-free public university in Brandenburg. NC-free (zulassungsfrei). Explicitly accepts Bachelor's degrees in natural or engineering sciences with focus on chemistry, materials chemistry, or chemical process engineering. Accessible/Safe fit for 14.7/20.",
+        "official_admissions_url": "https://www.b-tu.de/en/study/before-studying/application-admission-enrollment/bachelor-degree-programmes/4-b-foreign-hzb-foreign-citizen",
+        "official_program_url": "https://www.b-tu.de/en/chemistry-ms",
+        "program_name": "Chemistry: Materials, Engineering and Sustainability",
+        "province_or_state": "Brandenburg",
+        "related_discipline_category": "Sustainable Chemical & Materials Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "BTU Cottbus-Senftenberg",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline typically March 1 – May 15, 2027 via uni-assist",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#801-1000 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Bielefeld University",
+    "university_ranking": {
+      "qs_world_rank": "#1001-1200 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-bielefeld-university-m-sc-sustainable-chemistry",
+        "city": "Bielefeld",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-bielefeld.de / daad.de)",
+        "language_status": "100% English (B2 English; no German required)",
+        "notes": "Tuition-free public university. Covers biocatalysis, flow chemistry, and renewable building blocks. Requires >=120 ECTS in Chemistry and/or Physics (or corresponding workload in closely related technical degree); check AUT ChemE transcript carefully against 120 ECTS threshold (may require admissions interview).",
+        "official_admissions_url": "https://www.uni-bielefeld.de/international/come-in/studium/studium-mit-abschluss/bewerbung/",
+        "official_program_url": "https://ekvv.uni-bielefeld.de/sinfo/publ/master-as/sustainablechemistry?lang=EN",
+        "program_name": "Sustainable Chemistry",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Sustainable Chemistry & Biocatalysis",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Bielefeld University",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: June 1 – July 15, 2027 (uni-assist VPD may be needed)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#1001-1200 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Carl von Ossietzky University of Oldenburg",
+    "university_ranking": {
+      "qs_world_rank": "#1001-1200 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-carl-von-ossietzky-university-of-oldenburg-m-sc-sustainable-renewable-en",
+        "city": "Oldenburg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uol.de / daad.de)",
+        "language_status": "100% English (B2 English; no German required)",
+        "notes": "Tuition-free public university in Lower Saxony. Formerly PPRE. Accepts engineering/natural science B.Sc. (including Chemical Engineering). Covers solar, wind, hydrogen/storage, and energy conversion systems. Apply via uni-assist. Note early Jan 15, 2027 deadline for self-funded non-EU WS 2027/28!",
+        "official_admissions_url": "https://uol.de/en/ppre/",
+        "official_program_url": "https://uol.de/en/ppre/",
+        "program_name": "Sustainable Renewable Energy Technologies (SuRE)",
+        "province_or_state": "Lower Saxony",
+        "related_discipline_category": "Sustainable Energy & Storage Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Carl von Ossietzky University of Oldenburg",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Self-funded non-EU deadline Jan 15, 2027 via uni-assist (DAAD EPOS closed Oct 15, 2026)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#1001-1200 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Ernst Abbe University of Applied Sciences Jena (EAH Jena)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-ernst-abbe-university-of-applied-sciences-jena-eah-jena-m-eng-applied-ma",
+        "city": "Jena",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & EAH Jena official website",
+        "language_status": "100% English (B2 English: IELTS 6.0 / TOEFL iBT 79; no German required)",
+        "notes": "4 semesters; covers energy materials, filled polymers, composites, thin films, ceramics. Points-based aptitude selection requiring >= 80/110 points (45 pts GPA + 50 pts curriculum fit + 15 pts research/scientific achievements). Public university (semester fee only).",
+        "official_admissions_url": "https://www.eah-jena.de/en/studying/application-and-enrollment/application-information",
+        "official_program_url": "https://www.eah-jena.de/en/studies/degree-programmes/applied-materials-science-mengk",
+        "program_name": "Applied Materials Science",
+        "province_or_state": "Thuringia",
+        "related_discipline_category": "Materials / Polymer Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Ernst Abbe University of Applied Sciences Jena (EAH Jena)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: 2026-12-01 to 2027-07-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "FH Münster University of Applied Sciences",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-fh-m-nster-university-of-applied-sciences-m-sc-chemical-engineering",
+        "city": "Steinfurt",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & FH Münster official website",
+        "language_status": "100% English (B2 English required; no German required)",
+        "notes": "4 semesters; focuses on Chemical Processing or Applied Chemistry with practical lab projects. Requires German GPA <= 2.5 (14.7/20 = ~2.59 Bavarian is slightly above 2.5, though the examining board may grant exceptions for strong second-half grades, thesis, or professional achievements). Public university (semester fee only).",
+        "official_admissions_url": "https://www.fh-muenster.de/en/internationaloffice/aus-dem-ausland/abschluss-studierende",
+        "official_program_url": "https://www.fh-muenster.de/studiengaenge/en/chemical-engineering-master",
+        "program_name": "Chemical Engineering",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Chemical Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "FH Münster University of Applied Sciences",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: Non-EU deadline 2027-05-31 (opens 2027-02-01)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-fh-m-nster-university-of-applied-sciences-m-sc-materials-science-and-eng",
+        "city": "Steinfurt",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & FH Münster official website",
+        "language_status": "100% English (B2 English required; no German required)",
+        "notes": "Accepts BSc in chemistry, physics, materials science, or related engineering fields. Requires German GPA <= 2.5 (14.7/20 = ~2.59 Bavarian is borderline; exceptional board review possible for strong upper-division performance/thesis). Public university (semester fee only).",
+        "official_admissions_url": "https://www.fh-muenster.de/en/internationaloffice/aus-dem-ausland/abschluss-studierende",
+        "official_program_url": "https://www.fh-muenster.de/studiengaenge/en/materials-science-and-engineering-master",
+        "program_name": "Materials Science and Engineering",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Materials / Polymer Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "FH Münster University of Applied Sciences",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: Non-EU deadline 2027-05-31 (opens 2027-02-01)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Flensburg University of Applied Sciences (Hochschule Flensburg)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-flensburg-university-of-applied-sciences-hochschule-flensburg-m-sc-appli",
+        "city": "Flensburg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "HS Flensburg official website & DAAD",
+        "language_status": "100% English (B2 English required; no German required)",
+        "notes": "Summer intake only; accepts Biotechnology, Bioprocess Engineering, Food Technology, or closely related fields. Local NC selection by admission committee. Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.hs-flensburg.de/en/studying/how-to-apply",
+        "official_program_url": "https://hs-flensburg.de/en/studium/master/applied-biotechnology-and-food-science",
+        "program_name": "Applied Biotechnology and Food Science",
+        "province_or_state": "Schleswig-Holstein",
+        "related_discipline_category": "Biochemical / Bioprocess Engineering & Biotechnology",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Flensburg University of Applied Sciences (Hochschule Flensburg)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: International Non-EU 2026-11-15 to 2027-01-01 (via uni-assist)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Friedrich Schiller University Jena (FSU Jena)",
+    "university_ranking": {
+      "qs_world_rank": "#=567 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#217 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-friedrich-schiller-university-jena-fsu-jena-m-sc-chemistry-of-materials",
+        "city": "Jena",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-jena.de / daad.de)",
+        "language_status": "100% English (B2 English; no German required)",
+        "notes": "Tuition-free public university. Covers polymers, nanomaterials, batteries/fuel cells, and multi-scale simulation. Accepts B.Sc. in Chemical Engineering, Materials Science, Chemistry, or Physics (subject to chemistry/physics credits check). Apply via Friedolin 2.0. Good Mid-tier option for 14.7/20.",
+        "official_admissions_url": "https://www.matchem.uni-jena.de/32/application",
+        "official_program_url": "https://www.uni-jena.de/en/6535/m-sc-chemistry-of-materials",
+        "program_name": "Chemistry of Materials",
+        "province_or_state": "Thuringia",
+        "related_discipline_category": "Polymer & Materials Chemistry/Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Friedrich Schiller University Jena (FSU Jena)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU window April 1 – May 31, 2027 (Winter intake only)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=567 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#217 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+    "university_ranking": {
+      "qs_world_rank": "#=218 (QS 2027)",
+      "qs_chemeng_subject_rank": "#101-150 (QS ChemEng 2026)",
+      "the_world_rank": "#=201 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-friedrich-alexander-universit-t-erlangen-n-rnberg-fau-m-sc-clean-energy-",
+        "city": "Erlangen",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (fau.eu / daad.de)",
+        "language_status": "100% English (B2 English, TOEFL iBT 85 / IELTS 5.5; no German required)",
+        "notes": "Public research university in Bavaria; tuition-free (no general non-EU tuition at FAU, only semester contribution). Focuses on renewable energy conversion, hydrogen, catalysis, and chemical process engineering. Direct ChemE B.Sc. alignment. Apply via FAU campo portal.",
+        "official_admissions_url": "https://www.cep.study.fau.eu/prospective-students/master/application-master-msc/",
+        "official_program_url": "https://www.fau.eu/degree-program/clean-energy-processes-m-sc",
+        "program_name": "Clean Energy Processes (CEP)",
+        "province_or_state": "Bavaria",
+        "related_discipline_category": "Sustainable Chemical & Energy Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Jan 15, 2027 (Nov 30 recommended for visa); Winter 2027/2028: Non-EU deadline May 31, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=218 (QS 2027)",
+          "qs_chemeng_subject_rank": "#101-150 (QS ChemEng 2026)",
+          "the_world_rank": "#=201 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "HTW Dresden University of Applied Sciences",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-htw-dresden-university-of-applied-sciences-m-eng-environmental-engineeri",
+        "city": "Dresden",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & HTW Dresden official website",
+        "language_status": "100% English (IELTS 6.5 / TOEFL iBT 79; no German required for admission)",
+        "notes": "Explicitly accepts Chemical Engineering BSc; covers water/air/soil analysis, groundwater and wastewater treatment. Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.htw-dresden.de/en/studies/before-your-studies/application",
+        "official_program_url": "https://www.htw-dresden.de/en/studies/degree-programmes/environmental-engineering-master",
+        "program_name": "Environmental Engineering",
+        "province_or_state": "Saxony",
+        "related_discipline_category": "Environmental Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "HTW Dresden University of Applied Sciences",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: International Non-EU 2027-05-01 to 2027-06-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Hamburg University of Applied Sciences (HAW Hamburg)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-hamburg-university-of-applied-sciences-haw-hamburg-m-sc-process-engineer",
+        "city": "Hamburg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HAW Hamburg official website",
+        "language_status": "100% English (B2 English required; no German required for applicants with >= 210 ECTS; <210 ECTS requires B2 German)",
+        "notes": "Bergedorf campus; explicitly accepts Chemical Engineering. A 4-year BSc from AUT (240 ECTS equivalent >= 210 ECTS) avoids the German B2 bridge requirement. Competitive NC ranking based on GPA; VPD via uni-assist required. Public university (semester fee only).",
+        "official_admissions_url": "https://www.haw-hamburg.de/en/studium/im-studium/bewerbung/applying-for-a-masters-degree-course/",
+        "official_program_url": "https://www.haw-hamburg.de/en/studies/degree-courses/process-engineering-msc/",
+        "program_name": "Process Engineering",
+        "province_or_state": "Hamburg",
+        "related_discipline_category": "Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Hamburg University of Applied Sciences (HAW Hamburg)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: 2027-04-01 to 2027-05-15 (Summer 2027 closed 2026-11-15)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Hamburg University of Technology (TUHH)",
+    "university_ranking": {
+      "qs_world_rank": "#721-730 (QS 2027)",
+      "qs_chemeng_subject_rank": "#251-300 (QS ChemEng 2026)",
+      "the_world_rank": "#551-600 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-hamburg-university-of-technology-tuhh-m-sc-chemical-and-bioprocess-engin",
+        "city": "Hamburg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tuhh.de / daad.de)",
+        "language_status": "100% English (TOEFL iBT 90 / IELTS 6.5; no German required at admission)",
+        "notes": "Tuition-free public technical university. Directly accepts B.Sc. Chemical Engineering with core ECTS in math, chemistry/physics, thermodynamics, chemical & bioprocess engineering. Very strong match for AUT B.Sc. ChemE + R&D internship. Optional NIT MBA double-degree track available (tuition applies only to NIT MBA).",
+        "official_admissions_url": "https://www.tuhh.de/t3resources/tuhh/download/studium/studieninteressierte/How-to-apply-at-TUHH-general-2025.pdf",
+        "official_program_url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/international-study-programs/chemical-and-bioprocess-engineering-1",
+        "program_name": "Chemical and Bioprocess Engineering",
+        "province_or_state": "Hamburg",
+        "related_discipline_category": "Chemical & Bioprocess Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Hamburg University of Technology (TUHH)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Application window Dec 1, 2026 – March 1, 2027 (Winter intake only)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#721-730 (QS 2027)",
+          "qs_chemeng_subject_rank": "#251-300 (QS ChemEng 2026)",
+          "the_world_rank": "#551-600 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Hamm-Lippstadt University of Applied Sciences (HSHL)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-hamm-lippstadt-university-of-applied-sciences-hshl-m-sc-sustainable-mate",
+        "city": "Lippstadt",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HSHL official website",
+        "language_status": "100% English (B2 English required; no German required)",
+        "notes": "3 semesters (full-time); covers polymers, bioinspired materials, and circular economy lifecycles. No rigid NC/GPA cutoff! Requires 210 ECTS BSc with >= 100 ECTS in science/tech spanning 4 of 6 areas (Chemistry, Physics, Materials Science, Biology, Bionics, Micro/Nanotech) — strong fit for 4-year Chem Eng BSc. Public university (semester fee only).",
+        "official_admissions_url": "https://www.hshl.de/en/studying/online-registration-and-application",
+        "official_program_url": "https://www.hshl.de/en/studying/study-programs/master-programs/sustainable-materials-engineering/",
+        "program_name": "Sustainable Materials Engineering",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Materials / Polymer Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Hamm-Lippstadt University of Applied Sciences (HSHL)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: 2026-10-26 to 2027-01-15; Winter 2027/28: typically July 2027 (verify on myHSHL)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Hochschule Fresenius (Fresenius University of Applied Sciences)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-hochschule-fresenius-fresenius-university-of-applied-sciences-m-sc-bioan",
+        "city": "Idstein",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HS Fresenius official website",
+        "language_status": "100% English (B2 English: IELTS 6.0 / TOEFL iBT 70-85; no German required)",
+        "notes": "Private UAS (tuition fees apply); 4 semesters; no strict NC/GPA cutoff; admission via CV, transcript review, and interview. Covers instrumental bioanalytics, pharmaceutical analysis, chemistry.",
+        "official_admissions_url": "https://www.hs-fresenius.com/application/",
+        "official_program_url": "https://www.hs-fresenius.com/en/studies/master/bioanalytical-chemistry-and-pharmaceutical-analysis-m-sc/",
+        "program_name": "Bioanalytical Chemistry and Pharmaceutical Analysis",
+        "province_or_state": "Hesse",
+        "related_discipline_category": "Chemical Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Hochschule Fresenius (Fresenius University of Applied Sciences)",
+        "upcoming_intake_and_deadline_status": "Rolling admissions (recommended by May–July 2027 for Winter 2027/28 Non-EU visa)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-hochschule-fresenius-fresenius-university-of-applied-sciences-m-eng-bioc",
+        "city": "Idstein",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & HS Fresenius official website",
+        "language_status": "100% English (B2 English: IELTS 6.0 / TOEFL iBT 70-85; no German required)",
+        "notes": "Private UAS (tuition fees apply); explicitly accepts Chemical Engineering. No strict NC/GPA cutoff; admission via CV, transcript review, and 15-min interview. Covers upstream/downstream bioprocessing, mechanical process eng, GMP.",
+        "official_admissions_url": "https://www.hs-fresenius.com/application/",
+        "official_program_url": "https://www.hs-fresenius.com/en/studies/master/biochemical-engineering/",
+        "program_name": "Biochemical Engineering",
+        "province_or_state": "Hesse",
+        "related_discipline_category": "Biochemical / Bioprocess Engineering & Biotechnology",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Hochschule Fresenius (Fresenius University of Applied Sciences)",
+        "upcoming_intake_and_deadline_status": "Rolling admissions (recommended by May–July 2027 for Winter 2027/28 Non-EU visa)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Justus Liebig University Giessen (JLU)",
+    "university_ranking": {
+      "qs_world_rank": "#=521 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#401-450 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-justus-liebig-university-giessen-jlu-m-sc-sustainable-chemistry",
+        "city": "Giessen",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-giessen.de / daad.de)",
+        "language_status": "100% English (B2 English; no German required)",
+        "notes": "Tuition-free public university. Focuses on green synthesis, catalysis, and resource/energy efficiency. Evaluates Chemical Engineering B.Sc. case-by-case against GDCh Chemistry guidelines; can grant conditional admission with up to 30 ECTS catch-up courses. Accessible/Safe-to-Mid option via uni-assist.",
+        "official_admissions_url": "https://www.uni-giessen.de/en/study/courses/master/sustainable-chemistry/archive/content/app-entrance",
+        "official_program_url": "https://www.uni-giessen.de/en/study/courses/master/sustainable-chemistry",
+        "program_name": "Sustainable Chemistry",
+        "province_or_state": "Hesse",
+        "related_discipline_category": "Sustainable & Green Chemical Engineering/Chemistry",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Justus Liebig University Giessen (JLU)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline June 14/15, 2027 via uni-assist (May 31 recommended)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=521 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#401-450 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Kaiserslautern University of Applied Sciences (Hochschule Kaiserslautern)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-kaiserslautern-university-of-applied-sciences-hochschule-kaiserslautern-",
+        "city": "Pirmasens",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HS Kaiserslautern official website",
+        "language_status": "100% English (B2 English: IELTS 5.5+ / Cambridge B2 First; no German required)",
+        "notes": "3 semesters; double-degree option with Tomas Bata University in Zlin. Accepts Engineering/Natural Sciences BSc with 210 ECTS (4-year AUT BSc qualifies) and German GPA <= 2.5 (borderline for 14.7/20 = ~2.59 Bavarian). Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.hs-kl.de/en/applying-for-a-masters-degree-course",
+        "official_program_url": "https://www.hs-kl.de/en/centralservices/international-relations-and-languages/degree-programs-in-english/refinement-and-sustainability-of-polymer-and-composite-products",
+        "program_name": "Refinement and Sustainability of Polymer and Composite Products (RSPCP)",
+        "province_or_state": "Rhineland-Palatinate",
+        "related_discipline_category": "Polymer Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Kaiserslautern University of Applied Sciences (Hochschule Kaiserslautern)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: Non-EU deadline 2027-05-31 (Summer 2027 closed 2026-11-15)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Leibniz University Hannover (LUH)",
+    "university_ranking": {
+      "qs_world_rank": "#=470 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#351-375 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-leibniz-university-hannover-luh-m-sc-mechanical-engineering-english-trac",
+        "city": "Hannover",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-hannover.de / daad.de)",
+        "language_status": "100% English (C1 English required; no German required)",
+        "notes": "TU9 tuition-free public university. Unrestricted (no-NC) if subject-specific prerequisites are met. Explicitly accepts Process Engineering / Chemical Engineering B.Sc. into its Energy and Process Engineering specialization track. Requires uni-assist VPD before applying to LUH. Note C1 English requirement.",
+        "official_admissions_url": "https://www.maschinenbau.uni-hannover.de/en/study/before-the-study/masters-admission/translate-to-english-allgemeine-informationen",
+        "official_program_url": "https://www.maschinenbau.uni-hannover.de/studium/studiengaenge/maststudiengaenge/mechanical-engineering-english-track",
+        "program_name": "Mechanical Engineering (English Track) – Energy and Process Engineering",
+        "province_or_state": "Lower Saxony",
+        "related_discipline_category": "Energy & Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Leibniz University Hannover (LUH)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU window April 15 – May 31, 2027 (via uni-assist VPD)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=470 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#351-375 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Martin Luther University Halle-Wittenberg",
+    "university_ranking": {
+      "qs_world_rank": "#801-850 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-martin-luther-university-halle-wittenberg-m-sc-pharmaceutical-and-indust",
+        "city": "Halle (Saale)",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-halle.de)",
+        "language_status": "100% English (upper B2 English, IELTS 6.5 / TOEFL iBT 90; no German required)",
+        "notes": "FINAL INTAKE ALERT: Program is being phased out, with Winter 2027/2028 as the LAST intake (guaranteed completion through Sept 30, 2031). Accepts (Biochemical) Engineering / related degrees. Requires German grade better than 2.5 (14.7/20 = ~2.59 Bavarian, so borderline/verify). Apply via uni-assist.",
+        "official_admissions_url": "https://www.uni-halle.de/ssc/bewerbungsinformationen/ba-ma-studium/?lang=en",
+        "official_program_url": "https://studienangebot.uni-halle.de/pharmaceutical-and-industrial-biotechnology-master-120",
+        "program_name": "Pharmaceutical and Industrial Biotechnology (Final Intake WS 2027/28)",
+        "province_or_state": "Saxony-Anhalt",
+        "related_discipline_category": "Biochemical & Bioprocess Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Martin Luther University Halle-Wittenberg",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028 (final cohort): Feb 2027 – March 31, 2027 via uni-assist",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#801-850 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-martin-luther-university-halle-wittenberg-m-sc-polymer-materials-science",
+        "city": "Halle (Saale) & Merseburg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-halle.de / daad.de)",
+        "language_status": "100% English (B2 English, IELTS 6.0 / TOEFL; no German required)",
+        "notes": "Tuition-free public university (joint with HS Merseburg). Explicitly accepts Engineering degrees with polymer/chemical engineering/materials focus. Apply via uni-assist with Academic Overview form. Very Accessible/Safe fit for 14.7/20.",
+        "official_admissions_url": "https://www.uni-halle.de/ssc/bewerbungsinformationen/ba-ma-studium/?lang=en",
+        "official_program_url": "https://studienangebot.uni-halle.de/polymer-materials-science-master-120",
+        "program_name": "Polymer Materials Science",
+        "province_or_state": "Saxony-Anhalt",
+        "related_discipline_category": "Polymer Engineering & Materials Science",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Martin Luther University Halle-Wittenberg",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline June 15, 2027 via uni-assist (Winter intake only)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#801-850 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Merseburg University of Applied Sciences (with MLU Halle-Wittenberg)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-merseburg-university-of-applied-sciences-with-mlu-halle-wittenberg-m-sc-",
+        "city": "Merseburg / Halle (Saale)",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes, HS Merseburg & MLU Halle websites",
+        "language_status": "100% English (B2 English: IELTS 6.0 / TOEFL 550 PBT; no German required)",
+        "notes": "4 semesters; joint cooperative program between Martin Luther University Halle-Wittenberg and Hochschule Merseburg. Accepts Chemistry, Physics, or Polymer/Chemical Engineering with strong chemistry/physics/math fundamentals. Local NC (~2.5 benchmark). Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.natfak2.uni-halle.de/studium/polymer_materials_science/application_procedure/",
+        "official_program_url": "https://www.hs-merseburg.de/studium/studiengang/polymer-materials-science-msc/",
+        "program_name": "Polymer Materials Science",
+        "province_or_state": "Saxony-Anhalt",
+        "related_discipline_category": "Polymer Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Merseburg University of Applied Sciences (with MLU Halle-Wittenberg)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: Non-EU deadline 2027-06-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Nordhausen University of Applied Sciences (Hochschule Nordhausen)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-nordhausen-university-of-applied-sciences-hochschule-nordhausen-m-eng-re",
+        "city": "Nordhausen",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & HS Nordhausen official website",
+        "language_status": "100% English (B2 English: IELTS 6.0 / TOEFL iBT 79; no German required)",
+        "notes": "Explicitly accepts Process Engineering BSc; covers solar, wind, and biomass technologies. Requires German GPA <= 2.5 (borderline for 14.7/20 = ~2.59 Bavarian). Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.hs-nordhausen.de/en/studies/application/",
+        "official_program_url": "https://www.hs-nordhausen.de/en/studies/degree-programmes/renewable-energy-systems-meng-master/",
+        "program_name": "Renewable Energy Systems",
+        "province_or_state": "Thuringia",
+        "related_discipline_category": "Sustainable Chemical / Energy Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Nordhausen University of Applied Sciences (Hochschule Nordhausen)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: 2026-11-01 to 2027-03-31 / 2027-04-30",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "OTH Amberg-Weiden (East Bavarian Technical University of Applied Sciences)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-oth-amberg-weiden-east-bavarian-technical-university-of-applied-sciences",
+        "city": "Amberg / Weiden",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & OTH Amberg-Weiden official website",
+        "language_status": "100% English (B2 English: IELTS 6.0 / TOEFL iBT 80; no German required for admission; German A2 must be submitted by end of 2nd semester)",
+        "notes": "3 semesters, 90 ECTS (requires 210 ECTS, satisfied by 4-year AUT BSc). Accepts Process/Environmental/Energy Engineering BSc with thermodynamics/math/electrical fundamentals. VPD via uni-assist required. Public university (semester fee only).",
+        "official_admissions_url": "https://www.oth-aw.de/en/services-and-application/application-and-enrolment/",
+        "official_program_url": "https://www.oth-aw.de/en/studies/degree-programmes/international-energy-engineering-meng/",
+        "program_name": "International Energy Engineering",
+        "province_or_state": "Bavaria",
+        "related_discipline_category": "Sustainable Chemical / Energy Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "OTH Amberg-Weiden (East Bavarian Technical University of Applied Sciences)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: 2026-11-15 to 2027-01-15; Winter 2027/28: 2027-05-01 to 2027-07-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Offenburg University of Applied Sciences (Hochschule Offenburg)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-offenburg-university-of-applied-sciences-hochschule-offenburg-m-sc-biote",
+        "city": "Offenburg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HS Offenburg official website",
+        "language_status": "100% English (TOEFL iBT 79 / IELTS 6.0 required; no German required)",
+        "notes": "MBT German-Polish dual-degree option with UWM Olsztyn. Explicitly lists Chemical Engineering (with biotech/process focus) as eligible. Local NC selection prefers top-third graduates; Baden-Württemberg charges €1,500/semester non-EU tuition fee.",
+        "official_admissions_url": "https://hisinone.hs-offenburg.de/",
+        "official_program_url": "https://www.hs-offenburg.de/en/studies/master-programs/biotechnology",
+        "program_name": "Biotechnology (MBT)",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Biochemical / Bioprocess Engineering & Biotechnology",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Offenburg University of Applied Sciences (Hochschule Offenburg)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: Non-EU deadline 2027-03-31",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-offenburg-university-of-applied-sciences-hochschule-offenburg-m-sc-proce",
+        "city": "Offenburg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HS Offenburg official website",
+        "language_status": "100% English (TOEFL iBT 79 / IELTS 6.0 required; no German required)",
+        "notes": "MPE program; optional double degree with UWM Olsztyn (Poland). Explicitly accepts Chemical/Process Engineering. Local NC selection; internships viewed favorably. Note: Baden-Württemberg charges €1,500/semester non-EU tuition fee.",
+        "official_admissions_url": "https://hisinone.hs-offenburg.de/",
+        "official_program_url": "https://www.hs-offenburg.de/en/study/degree-programs/masters-programs/process-engineering",
+        "program_name": "Process Engineering (MPE)",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Offenburg University of Applied Sciences (Hochschule Offenburg)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: Non-EU deadline 2027-03-31",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Otto von Guericke University Magdeburg (OVGU)",
+    "university_ranking": {
+      "qs_world_rank": "#646 (QS 2027)",
+      "qs_chemeng_subject_rank": "#351-400 (QS ChemEng 2026)",
+      "the_world_rank": "#651-700 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-otto-von-guericke-university-magdeburg-ovgu-m-sc-chemical-and-energy-eng",
+        "city": "Magdeburg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (ovgu.de / fvst.ovgu.de / daad.de)",
+        "language_status": "100% English (B2 English; no German required)",
+        "notes": "Tuition-free public university. Directly tailored to B.Sc. Chemical Engineering (thermodynamics, fluid mechanics, heat/mass transfer, chemistry). IMPORTANT GPA WARNING: OVGU lists a minimum German grade equivalent of 2.30 or better; 14.7/20 (~2.59–2.99 Bavarian) is below 2.30, so verify with uni-assist/FVST if strict cutoff or borderline exceptions apply.",
+        "official_admissions_url": "https://www.fvst.ovgu.de/vst/en/CEE+_+PSEE+_+Study+Course+Information/CEE/Application.html",
+        "official_program_url": "https://www.ovgu.de/unimagdeburg/en/Study/Study+Programmes/Master/Chemical+and+Energy+Engineering-p-17622.html",
+        "program_name": "Chemical and Energy Engineering",
+        "province_or_state": "Saxony-Anhalt",
+        "related_discipline_category": "Chemical & Energy Process Engineering",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "Otto von Guericke University Magdeburg (OVGU)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Jan 15, 2027; Winter 2027/2028: July 15, 2027 (via uni-assist)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#646 (QS 2027)",
+          "qs_chemeng_subject_rank": "#351-400 (QS ChemEng 2026)",
+          "the_world_rank": "#651-700 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "RPTU Kaiserslautern-Landau",
+    "university_ranking": {
+      "qs_world_rank": "#1401+ (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#601-650 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-rptu-kaiserslautern-landau-m-sc-digital-process-engineering-dpe",
+        "city": "Kaiserslautern",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (mv.rptu.de)",
+        "language_status": "100% English (TOEFL iBT 80 / IELTS 6.0; no German required)",
+        "notes": "Tuition-free public university (~EUR 380/sem fee + EUR 60 foreign credential fee). Explicitly targets B.Sc. Chemical Engineering, Process Engineering, Bioprocess Engineering (includes Bioprocess, Reaction & Fluid Process Engineering, Thermodynamics). IMPORTANT GPA NOTE: RPTU specifies German grade <= 2.4 (or ~2.6/4.0); 14.7/20 (~2.59–2.99 Bavarian) is right near/slightly below 2.4, making this a stretch/borderline threshold check.",
+        "official_admissions_url": "https://applydpe.mv.rptu.de/",
+        "official_program_url": "https://mv.rptu.de/en/dpe/translate-to-english-information-for-applicants",
+        "program_name": "Digital Process Engineering (DPE)",
+        "province_or_state": "Rhineland-Palatinate",
+        "related_discipline_category": "Chemical & Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "RPTU Kaiserslautern-Landau",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU visa priority deadline April 30, 2027 (general June 15 / July 15)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#1401+ (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#601-650 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "RWTH Aachen University",
+    "university_ranking": {
+      "qs_world_rank": "#104 (QS 2027)",
+      "qs_chemeng_subject_rank": "#53 (QS ChemEng 2026)",
+      "the_world_rank": "#90 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-rwth-aachen-university-m-sc-sustainable-chemistry",
+        "city": "Aachen",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (rwth-aachen.de / daad.de)",
+        "language_status": "100% English (CEFR B2 English required; no German required)",
+        "notes": "TU9 public university. No general non-EU tuition in NRW (only semester contribution ~EUR 300). Accepts Chemistry or closely related degrees (Chemical Engineering evaluated on science/math CP equivalence, ~137 CP natural science/tech baseline; missing chemistry credits may yield conditional admission). Non-EU deadline varies by RWTHonline classification (March 1 for open-admission international vs May 1–July 15 listed on Chemistry page; verify portal). Good mid-to-top fit with AUT H+ degree if chemistry CP threshold is met.",
+        "official_admissions_url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/bewerbung-um-einen-studienplatz/~dedx/master-bewerbung/",
+        "official_program_url": "https://www.chemie.rwth-aachen.de/cms/chemie/studium/im-studium/masterstudiengaenge/~bkuvqi/masterstudiengang-sustainable-chemistry/?lidx=1",
+        "program_name": "Sustainable Chemistry",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Sustainable Chemical Engineering & Catalysis",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "RWTH Aachen University",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline March 1, 2027 (general non-EU RWTHonline) / May 1 – July 15, 2027 (listed on Sustainable Chemistry page); Summer deadline Jan 5, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#104 (QS 2027)",
+          "qs_chemeng_subject_rank": "#53 (QS ChemEng 2026)",
+          "the_world_rank": "#90 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "RWTH Aachen University (RWTH International Academy)",
+    "university_ranking": {
+      "qs_world_rank": "#104 (QS 2027; via parent RWTH Aachen University)",
+      "qs_chemeng_subject_rank": "#53 (QS ChemEng 2026; via parent RWTH Aachen University)",
+      "the_world_rank": "#90 (THE 2027; via parent RWTH Aachen University)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-rwth-aachen-university-rwth-international-academy-m-sc-battery-systems-e",
+        "city": "Aachen",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (rwth-aachen.de)",
+        "language_status": "100% English (CEFR B2+ English; no German required)",
+        "notes": "Offered via RWTH International Academy (fee-based continuing education track, unlike tuition-free public RWTH tracks). Explicitly accepts Chemistry/Chemical Engineering, Materials Science, Mechanical/Electrical Eng. Requires GRE or GEC test AND typically at least 12 months of relevant professional work experience by enrollment (R&D internship may partially help, verify if 12-month post-BSc threshold is strict).",
+        "official_admissions_url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/bewerbung-um-einen-studienplatz/~dedx/master-bewerbung/",
+        "official_program_url": "https://www.rwth-aachen.de/cms/root/studium/vor-dem-studium/studiengaenge/liste-aktuelle-studiengaenge/studiengangbeschreibung/management-and-engineering-in-technology/~bkouxw/battery-systems-engineering-m-sc/?lidx=1",
+        "program_name": "Battery Systems Engineering",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Electrochemical & Energy Process Engineering",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "RWTH Aachen University (RWTH International Academy)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline March 1, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#104 (QS 2027; via parent RWTH Aachen University)",
+          "qs_chemeng_subject_rank": "#53 (QS ChemEng 2026; via parent RWTH Aachen University)",
+          "the_world_rank": "#90 (THE 2027; via parent RWTH Aachen University)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Rhine-Waal University of Applied Sciences (Hochschule Rhein-Waal)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-rhine-waal-university-of-applied-sciences-hochschule-rhein-waal-m-sc-bio",
+        "city": "Kleve",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & HS Rhein-Waal official website",
+        "language_status": "100% English (B2 English: IELTS 5.5+; no German required)",
+        "notes": "NC-free if criteria met: requires German GPA <= 2.5 (borderline for 14.7/20 = ~2.59 Bavarian), 210 ECTS (4-year BSc qualifies), >= 20 weeks practical experience OR semester abroad, and >= 10 ECTS agric/env sciences + 10 ECTS natural sciences. Public university (semester fee only).",
+        "official_admissions_url": "https://www.hochschule-rhein-waal.de/en/academics/programmes/masters-degrees",
+        "official_program_url": "https://www.hochschule-rhein-waal.de/en/academics/degree-programmes/biological-resources-msc",
+        "program_name": "Biological Resources",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Biochemical / Bioprocess Engineering & Biotechnology",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Rhine-Waal University of Applied Sciences (Hochschule Rhein-Waal)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: December to 2027-01-15; Winter 2027/28: May to 2027-07-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Ruhr University Bochum (RUB)",
+    "university_ranking": {
+      "qs_world_rank": "#=402 (QS 2027)",
+      "qs_chemeng_subject_rank": "#251-300 (QS ChemEng 2026)",
+      "the_world_rank": "#261 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-ruhr-university-bochum-rub-m-sc-materials-science-and-simulation-mss",
+        "city": "Bochum",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (rub.de / daad.de)",
+        "language_status": "100% English (no German required)",
+        "notes": "Tuition-free public university hosted at ICAMS. Explicitly accepts B.Sc. in Chemical Engineering alongside Materials Science, Chemistry, Physics, Mechanical Engineering. Focuses on computational materials modeling & simulation. Good Mid-tier match for 14.7/20.",
+        "official_admissions_url": "https://studium.ruhr-uni-bochum.de/en/application-international-prospective-students",
+        "official_program_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4234/",
+        "program_name": "Materials Science and Simulation (MSS)",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Materials & Computational Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Ruhr University Bochum (RUB)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline March 15 / June 15, 2027 (verify ICAMS MSS portal)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=402 (QS 2027)",
+          "qs_chemeng_subject_rank": "#251-300 (QS ChemEng 2026)",
+          "the_world_rank": "#261 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-ruhr-university-bochum-rub-m-sc-mechanical-engineering-sustainable-energ",
+        "city": "Bochum",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (rub.de / daad.de)",
+        "language_status": "100% English (no German required)",
+        "notes": "Tuition-free public university; admission-free (no-NC). 3-semester (90 ECTS) program requiring 210 ECTS (7-sem) B.Sc. in Mechanical/Process/Chemical/Environmental Eng, OR 180 ECTS (6-sem) with make-up credits; AUT 4-year B.Sc. ChemE (~240 ECTS equivalent) fits well. Also checks top 35% / good grade.",
+        "official_admissions_url": "https://studium.ruhr-uni-bochum.de/en/application-international-prospective-students",
+        "official_program_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9113/",
+        "program_name": "Mechanical Engineering: Sustainable Energy Systems and Circular Process Engineering",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Circular & Sustainable Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Ruhr University Bochum (RUB)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Jan 15, 2027; Winter 2027/2028: July 15, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=402 (QS 2027)",
+          "qs_chemeng_subject_rank": "#251-300 (QS ChemEng 2026)",
+          "the_world_rank": "#261 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "SRH University",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-srh-university-m-eng-chemical-and-environmental-engineering",
+        "city": "Heidelberg",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "SRH University official website",
+        "language_status": "100% English (B2 English: IELTS 6.5 / TOEFL iBT 87; no German required)",
+        "notes": "Private UAS (tuition fees apply); holistic admission without strict NC/GPA cutoff (Pre-Master option available if needed). Covers chemical process optimization, environmental tech, resource efficiency.",
+        "official_admissions_url": "https://www.srh-university.de/en/application-admission/",
+        "official_program_url": "https://www.srh-university.de/en/master/chemical-and-environmental-engineering-meng/",
+        "program_name": "Chemical and Environmental Engineering",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Chemical Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "SRH University",
+        "upcoming_intake_and_deadline_status": "Rolling admissions (recommended by 2027-05-31 for Winter 2027/28 Non-EU visa)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-srh-university-m-eng-engineering-for-renewable-energy-water-and-waste-ma",
+        "city": "Heidelberg",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & SRH University official website",
+        "language_status": "100% English (B2 English: IELTS 6.5 / TOEFL iBT 87; no German required)",
+        "notes": "Private UAS (tuition fees apply); holistic admission without strict NC/GPA cutoff. Combines technical specializations in renewable energy, water supply, and waste management with international business.",
+        "official_admissions_url": "https://www.srh-university.de/en/application-admission/",
+        "official_program_url": "https://www.srh-university.de/en/master/engineering-for-renewable-energy-water-and-waste-management-meng/",
+        "program_name": "Engineering for Renewable Energy, Water and Waste Management",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Environmental Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "SRH University",
+        "upcoming_intake_and_deadline_status": "Rolling admissions (recommended by 2027-05-31 for Winter 2027/28 Non-EU visa)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-srh-university-m-sc-industrial-biotechnology-and-bioengineering",
+        "city": "Leipzig / Dresden / Hamburg / Berlin",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & SRH University official website",
+        "language_status": "100% English (B2 English: IELTS 6.5 / TOEFL iBT 87; no German required)",
+        "notes": "Private UAS (tuition fees apply); holistic admission without strict NC/GPA cutoff. Accepts engineering/chemistry/biotech BSc with foundational chemistry/biochem/biology/stats. Covers USP/DSP bioprocesses, synthetic biology.",
+        "official_admissions_url": "https://www.srh-university.de/en/application-admission/",
+        "official_program_url": "https://www.srh-university.de/en/master/industrial-biotechnology-and-bioengineering-msc/",
+        "program_name": "Industrial Biotechnology and Bioengineering",
+        "province_or_state": "Saxony / Hamburg / Berlin",
+        "related_discipline_category": "Biochemical / Bioprocess Engineering & Biotechnology",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "SRH University",
+        "upcoming_intake_and_deadline_status": "Rolling admissions (recommended by 2027-05-31 for Winter 2027/28 Non-EU visa)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TH Köln (University of Applied Sciences)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-th-k-ln-university-of-applied-sciences-m-sc-integrated-water-resources-m",
+        "city": "Cologne",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & TH Köln official website",
+        "language_status": "100% English (IELTS 6.0 / TOEFL iBT 80; no German required)",
+        "notes": "Requires German GPA <= 3.0 (14.7/20 = ~2.59 easily qualifies) and >= 15 ECTS in water-resources-related coursework, plus 500-word motivation letter and 2-page research proposal. Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.th-koeln.de/en/academics/integrated-water-resources-management-masters-program---how-to-apply_6977.php",
+        "official_program_url": "https://www.th-koeln.de/en/academics/integrated-water-resources-management-masters-program---how-to-apply_6977.php",
+        "program_name": "Integrated Water Resources Management (IWRM)",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Environmental Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "TH Köln (University of Applied Sciences)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: International Non-EU 2027-02-01 to 2027-03-31",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-th-k-ln-university-of-applied-sciences-m-sc-renewable-energy-management-",
+        "city": "Cologne",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & TH Köln official website",
+        "language_status": "100% English (IELTS 6.0 / TOEFL iBT 80; no German required)",
+        "notes": "Covers solar, wind, bioenergy, hydropower, and techno-economic assessment. Requires German GPA <= 3.0 (14.7/20 = ~2.59 easily qualifies) and relevant background. Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.th-koeln.de/en/academics/renewable-energy-management-masters-program---how-to-apply_87413.php",
+        "official_program_url": "https://www.th-koeln.de/en/academics/renewable-energy-management-masters-program_6990.php",
+        "program_name": "Renewable Energy Management (REM)",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Sustainable Chemical / Energy Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "TH Köln (University of Applied Sciences)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: International Non-EU 2027-02-01 to 2027-03-31",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TU Bergakademie Freiberg",
+    "university_ranking": {
+      "qs_world_rank": "#594 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-tu-bergakademie-freiberg-m-sc-chemical-engineering",
+        "city": "Freiberg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tu-freiberg.de)",
+        "language_status": "100% English at admission (TOEFL iBT 90 / IELTS 6.5; no German required at admission, compulsory German module during study)",
+        "notes": "Tuition-free public university (~EUR 107/sem contribution). Direct match for B.Sc. Chemical Engineering; evaluates competencies in 9 core disciplines (math, chem, physics, CS, thermo, fluid mech, heat/mass transfer, reaction eng, thermal separation). Very accessible/safe strong target for 14.7/20.",
+        "official_admissions_url": "https://tu-freiberg.de/en/study/your-studies/application",
+        "official_program_url": "https://tu-freiberg.de/en/study/master-chemical-engineering",
+        "program_name": "Chemical Engineering",
+        "province_or_state": "Saxony",
+        "related_discipline_category": "Chemical Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "TU Bergakademie Freiberg",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Jan 1 – April 15, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#594 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-tu-bergakademie-freiberg-m-sc-mechanical-and-process-engineering",
+        "city": "Freiberg",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tu-freiberg.de / daad.de)",
+        "language_status": "100% English at admission (TOEFL iBT 90 / IELTS 6.5; no German required at admission, compulsory accompanying German module unless C1)",
+        "notes": "Tuition-free public university. Explicitly accepts B.Sc. in Chemical Engineering, Process Engineering, or Mechanical Engineering with foundations in math, mechanics, thermodynamics, fluid mechanics, and process technology. Accessible/Safe target for 14.7/20.",
+        "official_admissions_url": "https://tu-freiberg.de/en/study/your-studies/application",
+        "official_program_url": "https://tu-freiberg.de/en/study/master-mechanical-and-process-engineering",
+        "program_name": "Mechanical and Process Engineering",
+        "province_or_state": "Saxony",
+        "related_discipline_category": "Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "TU Bergakademie Freiberg",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Jan 1 – April 15, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#594 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TU Berlin / HU Berlin / FU Berlin / University of Potsdam",
+    "university_ranking": {
+      "qs_world_rank": "#=158 (QS 2027, TU Berlin)",
+      "qs_chemeng_subject_rank": "#=37 (QS ChemEng 2026, TU Berlin)",
+      "the_world_rank": "#=171 (THE 2027, TU Berlin)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-tu-berlin-hu-berlin-fu-berlin-university-of-potsdam-m-sc-polymer-science",
+        "city": "Berlin / Potsdam",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (hu-berlin.de / daad.de)",
+        "language_status": "100% English (IELTS 6.5 / TOEFL iBT 90; no German required)",
+        "notes": "Joint program of TU Berlin (TU9), HU Berlin, FU Berlin, and University of Potsdam; tuition-free public universities. Open-admission (no-NC) if formal prerequisites met. Explicitly accepts B.Sc. in Chemistry, Physics, or Engineering (Chemical Engineering, Process Engineering, Materials Science). Strong match for 14.7/20.",
+        "official_admissions_url": "https://polymerscience.physik.hu-berlin.de/",
+        "official_program_url": "https://polymerscience.physik.hu-berlin.de/",
+        "program_name": "Polymer Science (Joint Master's Berlin–Potsdam)",
+        "province_or_state": "Berlin / Brandenburg",
+        "related_discipline_category": "Polymer Engineering & Science",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "TU Berlin / HU Berlin / FU Berlin / University of Potsdam",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline April 30, 2027 (Summer 2027 closed Oct 31, 2026)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=158 (QS 2027, TU Berlin)",
+          "qs_chemeng_subject_rank": "#=37 (QS ChemEng 2026, TU Berlin)",
+          "the_world_rank": "#=171 (THE 2027, TU Berlin)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TU Chemnitz",
+    "university_ranking": {
+      "qs_world_rank": "#1001-1200 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-tu-chemnitz-m-sc-advanced-functional-materials",
+        "city": "Chemnitz",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tu-chemnitz.de / daad.de)",
+        "language_status": "100% English (B2 English, IELTS 5.5 / TOEFL iBT 87; no German required at admission, A2 German module included)",
+        "notes": "Tuition-free public university. Targets Physics/Chemistry/Materials Science B.Sc., with individual evaluation for Chemical/Process Engineering B.Sc. + basic lab experience requirement. Apply via uni-assist. Accessible/Safe option.",
+        "official_admissions_url": "https://www.tu-chemnitz.de/studentenservice/stusek/auslbachmast.php.en",
+        "official_program_url": "https://www.tu-chemnitz.de/naturwiss/chemie/studium/AFM/index.html.en",
+        "program_name": "Advanced Functional Materials",
+        "province_or_state": "Saxony",
+        "related_discipline_category": "Polymer & Functional Materials Chemistry/Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "TU Chemnitz",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Jan 15, 2027; Winter 2027/2028: July 15, 2027 (via uni-assist)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#1001-1200 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TU Clausthal",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#1001-1200 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-tu-clausthal-m-sc-chemistry-applied-chemistry-polymer-chemistry-tracks",
+        "city": "Clausthal-Zellerfeld",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tu-clausthal.de)",
+        "language_status": "100% English (TOEFL/IELTS; no German required)",
+        "notes": "Tuition-free public university in Lower Saxony (application fee for foreign credentials). Features Applied Chemistry and Polymer Chemistry specializations. Explicitly accepts Chemical Engineering B.Sc. (admission committee may assign minor conditional chemistry courses/Auflagen). Zulassungsfrei (NC-free). Great Accessible/Safe fit for 14.7/20.",
+        "official_admissions_url": "https://www.izc.tu-clausthal.de/en/ways-to-clausthal/degree-seeking-students/application",
+        "official_program_url": "https://www.studiengaenge.tu-clausthal.de/en/programs/chemistry-master-studiengang-014",
+        "program_name": "Chemistry (Applied Chemistry / Polymer Chemistry tracks)",
+        "province_or_state": "Lower Saxony",
+        "related_discipline_category": "Polymer & Applied Chemical Sciences",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "TU Clausthal",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Jan 15, 2027; Winter 2027/2028: July 15, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#1001-1200 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-tu-clausthal-m-sc-petroleum-engineering",
+        "city": "Clausthal-Zellerfeld",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tu-clausthal.de)",
+        "language_status": "100% English (IELTS 6.5 / TOEFL 85; no German required)",
+        "notes": "Tuition-free public university. Accepts closely related engineering B.Sc. (Chemical Engineering satisfies >=32 CP math/phys/chem/EE and part of mechanics), though conditional admission (Auflagen) in >=7 CP geosciences and petroleum/drilling basics is common for ChemE graduates. Accessible/Safe option.",
+        "official_admissions_url": "https://www.izc.tu-clausthal.de/en/ways-to-clausthal/degree-seeking-students/application",
+        "official_program_url": "https://www.studiengaenge.tu-clausthal.de/en/programs/petroleum-engineering-master-studiengang-047",
+        "program_name": "Petroleum Engineering",
+        "province_or_state": "Lower Saxony",
+        "related_discipline_category": "Subsurface Energy & Hydrocarbon Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "TU Clausthal",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Jan 15, 2027; Winter 2027/2028: July 15, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#1001-1200 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TU Darmstadt",
+    "university_ranking": {
+      "qs_world_rank": "#250 (QS 2027)",
+      "qs_chemeng_subject_rank": "Ranked in QS ChemEng 2026 (exact band not indexed in search; Top 200 per TU Darmstadt)",
+      "the_world_rank": "#=284 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-tu-darmstadt-m-sc-bio-materials-engineering",
+        "city": "Darmstadt",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tu-darmstadt.de)",
+        "language_status": "100% English (individual electives may be in German; no German required for admission)",
+        "notes": "TU9 tuition-free public university. Explicitly accepts Process Engineering, Chemical Engineering, Mechanical Engineering, and Materials Science B.Sc. equivalents; offers specializations in Paper Science, Biofabrication, or General track. Competence check / possible interview. Note 6–8 week evaluation time.",
+        "official_admissions_url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbungsfristen/bachelor_studiengaenge_2/index.en.jsp",
+        "official_program_url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_378368.en.jsp",
+        "program_name": "Bio-Materials Engineering",
+        "province_or_state": "Hesse",
+        "related_discipline_category": "Biomaterials & Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "TU Darmstadt",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Dec 1, 2026 – Jan 15, 2027; Winter 2027/2028: June 1 – July 15, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#250 (QS 2027)",
+          "qs_chemeng_subject_rank": "Ranked in QS ChemEng 2026 (exact band not indexed in search; Top 200 per TU Darmstadt)",
+          "the_world_rank": "#=284 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-tu-darmstadt-m-sc-biomolecular-engineering-molecular-biotechnology",
+        "city": "Darmstadt",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tu-darmstadt.de / daad.de)",
+        "language_status": "100% English (no German required)",
+        "notes": "TU9 tuition-free public university. Requires equivalent B.Sc. with >=40 CP chemistry, >=35 CP biology, >=20 CP molecular/analytical biotech (up to 30 CP conditional catch-up courses or oral test possible; ChemE B.Sc. must check biology CP gap carefully).",
+        "official_admissions_url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbungsfristen/bachelor_studiengaenge_2/index.en.jsp",
+        "official_program_url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/studienangebot_studiengaenge/studiengang_183424.en.jsp",
+        "program_name": "Biomolecular Engineering – Molecular Biotechnology",
+        "province_or_state": "Hesse",
+        "related_discipline_category": "Biochemical & Molecular Bioprocess Engineering",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "TU Darmstadt",
+        "upcoming_intake_and_deadline_status": "Summer 2027: Dec 1, 2026 – Jan 15, 2027; Winter 2027/2028: June 1 – July 15, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#250 (QS 2027)",
+          "qs_chemeng_subject_rank": "Ranked in QS ChemEng 2026 (exact band not indexed in search; Top 200 per TU Darmstadt)",
+          "the_world_rank": "#=284 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TU Dortmund University",
+    "university_ranking": {
+      "qs_world_rank": "#691 (QS 2027)",
+      "qs_chemeng_subject_rank": "#151-200 (QS ChemEng 2026)",
+      "the_world_rank": "#451-500 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-tu-dortmund-university-m-sc-chemical-engineering-process-systems-enginee",
+        "city": "Dortmund",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (bci.tu-dortmund.de / international.tu-dortmund.de)",
+        "language_status": "100% English (TOEFL/IELTS/Cambridge; no German required for PSE stream)",
+        "notes": "Public university, tuition-free (semester contribution only). PSE is the English-taught track of M.Sc. Chemical Engineering. Emphasizes process control, simulation, and mathematical modeling; requires strong academic performance ('excellent previous academic performance'), LoRs, and motivation letter—14.7/20 (~2.59–2.99 Bavarian) makes this slightly competitive, so highlight R&D internship and strong quantitative/modeling grades.",
+        "official_admissions_url": "https://international.tu-dortmund.de/en/international-applicants/application/master/application-for-non-eu/eea/",
+        "official_program_url": "https://bci.tu-dortmund.de/en/studies/study-programmes/process-systems-engineering/requirements/",
+        "program_name": "Chemical Engineering – Process Systems Engineering (PSE)",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Chemical & Process Engineering",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "TU Dortmund University",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline May 15, 2027 (Winter intake only)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#691 (QS 2027)",
+          "qs_chemeng_subject_rank": "#151-200 (QS ChemEng 2026)",
+          "the_world_rank": "#451-500 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TU Dortmund University (EUREF-Campus Düsseldorf)",
+    "university_ranking": {
+      "qs_world_rank": "#691 (QS 2027, TU Dortmund University)",
+      "qs_chemeng_subject_rank": "#151-200 (QS ChemEng 2026, TU Dortmund University)",
+      "the_world_rank": "#451-500 (THE 2027, TU Dortmund University)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-tu-dortmund-university-euref-campus-d-sseldorf-m-sc-sustainable-energy-a",
+        "city": "Düsseldorf (EUREF-Campus)",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (daad.de / international-academy-for-german-engineering.de)",
+        "language_status": "100% English (no German required)",
+        "notes": "3-semester (90 ECTS) interdisciplinary continuing-education Master's accredited by TU Dortmund at EUREF-Campus Düsseldorf. Fee-based: ~EUR 4,995/semester (total ~EUR 9,990–15,000) plus TU Dortmund semester contribution. Early-bird deadline Jan 12, 2027; scholarship deadline Mar 1, 2027; final non-EU deadline May 15, 2027.",
+        "official_admissions_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11069/",
+        "official_program_url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11069/",
+        "program_name": "Sustainable Energy and Hydrogen Infrastructures",
+        "province_or_state": "North Rhine-Westphalia",
+        "related_discipline_category": "Sustainable Energy & Hydrogen Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "TU Dortmund University (EUREF-Campus Düsseldorf)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Early bird Jan 12, 2027; Scholarship Mar 1, 2027; Non-EU deadline May 15, 2027",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#691 (QS 2027, TU Dortmund University)",
+          "qs_chemeng_subject_rank": "#151-200 (QS ChemEng 2026, TU Dortmund University)",
+          "the_world_rank": "#451-500 (THE 2027, TU Dortmund University)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "TU Dresden",
+    "university_ranking": {
+      "qs_world_rank": "#=185 (QS 2027)",
+      "qs_chemeng_subject_rank": "#151-200 (QS ChemEng 2026)",
+      "the_world_rank": "#=168 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-tu-dresden-m-sc-biochemical-engineering",
+        "city": "Dresden",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tu-dresden.de)",
+        "language_status": "100% English (B2 English required; no German required)",
+        "notes": "TU9 university; tuition-free public university. NEW English-taught Master's launching Winter 2027/28 in the Faculty of Mechanical Science and Engineering, explicitly designed for engineering (Chemical/Process/Bioprocess) and natural science graduates. Monitor TU Dresden SINS portal for exact 2027/28 admission regulation/application window confirmation.",
+        "official_admissions_url": "https://tu-dresden.de/sins",
+        "official_program_url": "https://tu-dresden.de/ing/maschinenwesen/studium/studienangebot/master-biochemical-engineering?set_language=en",
+        "program_name": "Biochemical Engineering",
+        "province_or_state": "Saxony",
+        "related_discipline_category": "Biochemical & Bioprocess Engineering",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "TU Dresden",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Launching WS 2027/28; expected non-EU deadline May 31, 2027 (confirm exact dates on TUD SINS)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=185 (QS 2027)",
+          "qs_chemeng_subject_rank": "#151-200 (QS ChemEng 2026)",
+          "the_world_rank": "#=168 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Technical University of Munich (TUM Campus Straubing)",
+    "university_ranking": {
+      "qs_world_rank": "#25 (QS 2027, TUM)",
+      "qs_chemeng_subject_rank": "#=45 (QS ChemEng 2026, TUM)",
+      "the_world_rank": "#25 (THE 2027, TUM)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-technical-university-of-munich-tum-campus-straubing-m-sc-chemical-biotec",
+        "city": "Straubing",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tum.de / daad.de)",
+        "language_status": "100% English (IELTS 6.5 / TOEFL iBT 88; no German required)",
+        "notes": "TU9 university (TUM Campus Straubing). Directly accepts B.Sc. Chemical Engineering alongside Biotechnology/Biochemistry. Uses multi-stage Aptitude Assessment (grade + curricular match + possible interview/test). Requires uni-assist VPD. Non-EU TUM tuition fees apply (~EUR 4,000–6,000/semester).",
+        "official_admissions_url": "https://www.tum.de/en/studies/application/application-info-portal/application-international/",
+        "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/chemical-biotechnology-master-of-science-msc",
+        "program_name": "Chemical Biotechnology",
+        "province_or_state": "Bavaria",
+        "related_discipline_category": "Biochemical & Bioprocess Engineering",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "Technical University of Munich (TUM Campus Straubing)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Jan 1 / Apr 1 – May 31, 2027 (Summer 2027 closed Nov 30, 2026)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#25 (QS 2027, TUM)",
+          "qs_chemeng_subject_rank": "#=45 (QS ChemEng 2026, TUM)",
+          "the_world_rank": "#25 (THE 2027, TUM)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-technical-university-of-munich-tum-campus-straubing-m-sc-sustainable-ene",
+        "city": "Straubing",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tum.de / daad.de)",
+        "language_status": "100% English (IELTS 6.5 / TOEFL iBT 88; no German required)",
+        "notes": "TU9 university (TUM Campus Straubing). Covers chemical, thermal, mechanical, and bioprocess engineering + renewable energy & carbon capture. Requires uni-assist VPD prior to May 31 and passes TUM Aptitude Assessment (Eignungsverfahren). Note: TUM charges non-EU tuition fees (typically ~EUR 4,000–6,000/semester; check waivers). With ~2.59–2.99 Bavarian GPA, aptitude assessment Stage 2 interview/test may be needed.",
+        "official_admissions_url": "https://www.tum.de/en/studies/application/application-info-portal/application-international/",
+        "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/sustainable-energy-and-processes-master-of-science-msc",
+        "program_name": "Sustainable Energy and Processes",
+        "province_or_state": "Bavaria",
+        "related_discipline_category": "Sustainable Chemical & Energy Process Engineering",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "Technical University of Munich (TUM Campus Straubing)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Application period Feb 1 / Apr 1 – May 31, 2027 (Summer 2027 closed Nov 30, 2026)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#25 (QS 2027, TUM)",
+          "qs_chemeng_subject_rank": "#=45 (QS ChemEng 2026, TUM)",
+          "the_world_rank": "#25 (THE 2027, TUM)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Technical University of Munich (TUM Campus Straubing) & BOKU Vienna",
+    "university_ranking": {
+      "qs_world_rank": "#25 (QS 2027, TUM)",
+      "qs_chemeng_subject_rank": "#=45 (QS ChemEng 2026, TUM)",
+      "the_world_rank": "#25 (THE 2027, TUM)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-technical-university-of-munich-tum-campus-straubing-boku-vienna-m-sc-bio",
+        "city": "Straubing (joint with Vienna, Austria)",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (tum.de / boku.ac.at / daad.de)",
+        "language_status": "100% English (IELTS 6.5 / TOEFL iBT 88; no German required)",
+        "notes": "Joint degree between TUM Campus Straubing and BOKU Vienna focusing on bioeconomy, biomass processing, and process engineering. Accepts B.Sc. in engineering/natural sciences. Apply via TUM (requires uni-assist VPD) then register at BOKU. TUM non-EU tuition applies during TUM semesters; Austrian structure at BOKU.",
+        "official_admissions_url": "https://www.tum.de/en/studies/application/application-info-portal/application-international/",
+        "official_program_url": "https://www.tum.de/en/studies/degree-programs/detail/biomass-technology-master-of-science-msc?graduation=Master&cHash=77144b9a782759d86519b0cb899f9ec4",
+        "program_name": "Biomass Technology (Joint Degree TUM–BOKU)",
+        "province_or_state": "Bavaria",
+        "related_discipline_category": "Bioprocess & Sustainable Chemical/Energy Process Engineering",
+        "tier_for_14_7_gpa": "Top-tier",
+        "university_name": "Technical University of Munich (TUM Campus Straubing) & BOKU Vienna",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: April 1 – May 31, 2027 (Summer 2027 closed Nov 30, 2026)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#25 (QS 2027, TUM)",
+          "qs_chemeng_subject_rank": "#=45 (QS ChemEng 2026, TUM)",
+          "the_world_rank": "#25 (THE 2027, TUM)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Technische Hochschule Ingolstadt (THI)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked (THE 2027 Reporter)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-technische-hochschule-ingolstadt-thi-m-eng-hydrogen-technologies-and-app",
+        "city": "Ingolstadt",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & THI official website",
+        "language_status": "100% English (transitioned to English WS 2026/27; B2 English required; no German required)",
+        "notes": "3 semesters, 90 ECTS; covers hydrogen production, storage, transport, and industrial applications. Explicitly accepts Chemical Engineering and related engineering/natural science degrees. Non-EU tuition ~€1,200/semester in Bavaria; VPD via uni-assist required.",
+        "official_admissions_url": "https://www.thi.de/en/studies/application/application-for-a-masters-degree-at-thi/",
+        "official_program_url": "https://www.thi.de/en/mechanical-engineering/degree-programmes/hydrogen-technologies-and-applications-meng/",
+        "program_name": "Hydrogen Technologies and Applications",
+        "province_or_state": "Bavaria",
+        "related_discipline_category": "Sustainable Chemical / Energy Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Technische Hochschule Ingolstadt (THI)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: 2026-10-15 to 2027-01-15; Winter 2027/28: 2027-04-01 to 2027-07-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked (THE 2027 Reporter)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      },
+      {
+        "id": "germany-technische-hochschule-ingolstadt-thi-m-sc-renewable-energy-systems",
+        "city": "Ingolstadt",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & THI official website",
+        "language_status": "100% English (B2 English: IELTS 6.0 / TOEFL iBT 71; no German required)",
+        "notes": "Accepts Engineering or Natural Sciences BSc with 210 ECTS (4-year AUT BSc qualifies); Chem Eng fits via thermodynamics, process design, and energy/hydrogen modules (subject to board review). Non-EU tuition ~€1,200/semester in Bavaria; VPD via uni-assist required.",
+        "official_admissions_url": "https://www.thi.de/en/studies/application/application-for-a-masters-degree-at-thi/",
+        "official_program_url": "https://www.thi.de/en/mechanical-engineering/degree-programmes/renewable-energy-systems-msc/",
+        "program_name": "Renewable Energy Systems",
+        "province_or_state": "Bavaria",
+        "related_discipline_category": "Sustainable Chemical / Energy Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Technische Hochschule Ingolstadt (THI)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: 2027-04-01 to 2027-07-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked (THE 2027 Reporter)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Technische Hochschule Lübeck (TH Lübeck)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-technische-hochschule-l-beck-th-l-beck-m-eng-water-engineering",
+        "city": "Lübeck",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & TH Lübeck official website",
+        "language_status": "100% English (B2 English: IELTS 6.0 / TOEFL iBT 80; no German required)",
+        "notes": "4 semesters, 120 ECTS; covers wastewater treatment, groundwater remediation, modeling. Requires German GPA <= 2.7 (14.7/20 = ~2.59 qualifies!). Note: Chemical Engineering eligible only as comparable field if transcript demonstrates sufficient water-related modules/thesis. Apply via uni-assist. Public university (semester fee only).",
+        "official_admissions_url": "https://www.th-luebeck.de/en/studies/degree-programs/master/water-engineering-msc/application/",
+        "official_program_url": "https://www.th-luebeck.de/en/studies/degree-programs/master/water-engineering-msc/",
+        "program_name": "Water Engineering",
+        "province_or_state": "Schleswig-Holstein",
+        "related_discipline_category": "Environmental Process Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "Technische Hochschule Lübeck (TH Lübeck)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: Non-EU deadline 2027-03-01",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Technische Hochschule Mannheim (TH Mannheim)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-technische-hochschule-mannheim-th-mannheim-m-sc-biotechnology",
+        "city": "Mannheim",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "DAAD International Programmes & TH Mannheim official website",
+        "language_status": "100% English (IELTS 6.0 / TOEFL 92 / Cambridge B2 required; no German required)",
+        "notes": "3 semesters; includes Renewable Resources & Bioprocess Technology track. Requires German GPA <= 2.5 (borderline for 14.7/20 = ~2.59 Bavarian) AND >= 6 months relevant practical experience (check if R&D internship meets 6-month threshold). Note: Baden-Württemberg €1,500/semester non-EU tuition fee.",
+        "official_admissions_url": "https://mycampus.th-mannheim.de/",
+        "official_program_url": "https://www.th-mannheim.de/studium/studiengaenge/biotechnology-msc/",
+        "program_name": "Biotechnology",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Biochemical / Bioprocess Engineering & Biotechnology",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Technische Hochschule Mannheim (TH Mannheim)",
+        "upcoming_intake_and_deadline_status": "Winter 2027/28: 2027-04-15 to 2027-05-15/30 (Summer 2027 closed 2026-11-30)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Ulm University",
+    "university_ranking": {
+      "qs_world_rank": "#=575 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#239 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-ulm-university-m-sc-chemical-engineering",
+        "city": "Ulm",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-ulm.de / daad.de)",
+        "language_status": "100% English (B2 English, IELTS 5.5+; no German required)",
+        "notes": "Public university in Baden-Württemberg (EUR 1,500/semester non-EU tuition). Directly aligned with B.Sc. Chemical Engineering; explicitly requires German grade <= 3.0, which 14.7/20 (~2.59–2.99 Bavarian) satisfies! Apply via uni-assist. Solid Mid-tier/Accessible match.",
+        "official_admissions_url": "https://www.uni-ulm.de/en/study/application-and-enrolment/masters-programmes/chemical-engineering-master/",
+        "official_program_url": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/detail/university-of-ulm-chemical-engineering-w51199/?hec-id=w51199",
+        "program_name": "Chemical Engineering",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Chemical Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Ulm University",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Feb 1 – March 15, 2027 via uni-assist (Summer 2027 closed Nov 15, 2026)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=575 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#239 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "University of Bremen",
+    "university_ranking": {
+      "qs_world_rank": "#=581 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#351-375 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-university-of-bremen-m-sc-materials-chemistry-and-mineralogy",
+        "city": "Bremen",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-bremen.de)",
+        "language_status": "100% English (B2.2 English required; no German required)",
+        "notes": "Tuition-free public university. Requires >=10 ECTS Math, >=10 ECTS Chemistry, >=10 ECTS Physics, and >=24 ECTS Mineralogy/Crystallography/Chemistry/Materials Science (standard B.Sc. ChemE meets these thresholds!), plus written online/on-site aptitude test (min 50%). Good Accessible/Safe-to-Mid option.",
+        "official_admissions_url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/materials-chemistry-and-mineralogy-master",
+        "official_program_url": "https://www.uni-bremen.de/en/studies/orientation-application/offered-study-program/dbs/study/materials-chemistry-and-mineralogy-master",
+        "program_name": "Materials Chemistry and Mineralogy",
+        "province_or_state": "Bremen",
+        "related_discipline_category": "Materials & Catalysis Chemistry",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "University of Bremen",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: March 1 – April 30, 2027 (preliminary check Feb 28)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=581 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#351-375 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "University of Freiburg",
+    "university_ranking": {
+      "qs_world_rank": "#245 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#139 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-university-of-freiburg-m-sc-sustainable-materials-crystalline-materials-",
+        "city": "Freiburg im Breisgau",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-freiburg.de / study-in-germany.com / daad.de)",
+        "language_status": "100% English (Crystalline Materials profile line; B2 English; no German required for this track)",
+        "notes": "Public university in Baden-Württemberg (EUR 1,500/semester non-EU tuition). Note: Only the Crystalline Materials track is 100% English (Polymer Sciences and Functional Materials tracks are bilingual). Requires Chemistry/Materials/Physics/Engineering B.Sc. meeting math/physics/chemistry/materials ECTS.",
+        "official_admissions_url": "https://uni-freiburg.de/cup-en/studies-teaching/application-degree-chemistry/",
+        "official_program_url": "https://www.study-in-germany.com/en/plan-your-studies/study-options/programme/higher-education-compass/detail/university-of-freiburg-sustainable-materials-w42559/?hec-id=w42559",
+        "program_name": "Sustainable Materials – Crystalline Materials track",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Materials & Sustainable Chemical Sciences",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "University of Freiburg",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Deadline July 15, 2027 (Winter intake only)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#245 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#139 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "University of Hohenheim",
+    "university_ranking": {
+      "qs_world_rank": "#771-780 (QS 2027)",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "#376-400 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-university-of-hohenheim-m-sc-bioeconomy",
+        "city": "Stuttgart",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-hohenheim.de / daad.de)",
+        "language_status": "100% English (no German required)",
+        "notes": "Public university in Baden-Württemberg (EUR 1,500/semester non-EU tuition). Explicitly lists Process Engineering (Verfahrenstechnik) / engineering & natural science profiles as eligible! Requires German grade <= 3.0 (14.7/20 qualifies!). Strong bioeconomy/bioprocess fit.",
+        "official_admissions_url": "https://dein-studium.uni-hohenheim.de/en/applying-and-enrolling/applying/application-for-the-masters-in-bioeconomy",
+        "official_program_url": "https://www.uni-hohenheim.de/en/bioeconomy-master",
+        "program_name": "Bioeconomy",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Bioprocess & Bioeconomy Engineering",
+        "tier_for_14_7_gpa": "Accessible/Safe",
+        "university_name": "University of Hohenheim",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Non-EU deadline June 15, 2027 (Winter intake only)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#771-780 (QS 2027)",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "#376-400 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "University of Stuttgart",
+    "university_ranking": {
+      "qs_world_rank": "#=318 (QS 2027)",
+      "qs_chemeng_subject_rank": "#201-250 (QS ChemEng 2026)",
+      "the_world_rank": "#301-325 (THE 2027)",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-university-of-stuttgart-m-sc-waste-air-quality-control-solid-waste-and-w",
+        "city": "Stuttgart",
+        "country": "Germany",
+        "degree_type": "M.Sc.",
+        "discovery_source": "search_web (uni-stuttgart.de)",
+        "language_status": "100% English at admission (TOEFL iBT 88 / IELTS 6.5; German A2 NOT required at application, must be completed by end of 3rd semester via free intensive course)",
+        "notes": "TU9 university in Baden-Württemberg (EUR 1,500/semester non-EU tuition). Explicitly accepts B.Sc. Chemical Engineering & Process Engineering. No hard GPA cutoff published; 14.7/20 (~2.59–2.99 Bavarian) with strong process/environmental fit and R&D internship is competitive.",
+        "official_admissions_url": "https://www.waste.uni-stuttgart.de/about-us/application-procedure/",
+        "official_program_url": "https://www.waste.uni-stuttgart.de/about-us/application-procedure/",
+        "program_name": "WASTE (Air Quality Control, Solid Waste and Waste Water Process Engineering)",
+        "province_or_state": "Baden-Württemberg",
+        "related_discipline_category": "Environmental & Chemical Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "University of Stuttgart",
+        "upcoming_intake_and_deadline_status": "Winter 2027/2028: Nov 15, 2026 – Feb 15, 2027 (Winter intake only)",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "#=318 (QS 2027)",
+          "qs_chemeng_subject_rank": "#201-250 (QS ChemEng 2026)",
+          "the_world_rank": "#301-325 (THE 2027)",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  },
+  {
+    "university_name": "Weihenstephan-Triesdorf University of Applied Sciences (HSWT)",
+    "university_ranking": {
+      "qs_world_rank": "Not ranked",
+      "qs_chemeng_subject_rank": "Not ranked in subject",
+      "the_world_rank": "Not ranked",
+      "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+    },
+    "programs": [
+      {
+        "id": "germany-weihenstephan-triesdorf-university-of-applied-sciences-hswt-m-eng-intern",
+        "city": "Weidenbach (Triesdorf)",
+        "country": "Germany",
+        "degree_type": "M.Eng.",
+        "discovery_source": "DAAD International Programmes & HSWT official website",
+        "language_status": "100% English for compulsory modules (B2 English required upon application; German A2 required by end of studies)",
+        "notes": "Requires German GPA <= 2.5 (borderline for 14.7/20 = ~2.59 Bavarian) and relevant engineering/science BSc. Public university (semester fee only).",
+        "official_admissions_url": "https://www.hswt.de/en/study/degrees/master",
+        "official_program_url": "https://www.hswt.de/en/studies/degree-programmes/master/international-environmental-engineering",
+        "program_name": "International Master's in Environmental Engineering",
+        "province_or_state": "Bavaria",
+        "related_discipline_category": "Environmental Process Engineering",
+        "tier_for_14_7_gpa": "Mid-tier",
+        "university_name": "Weihenstephan-Triesdorf University of Applied Sciences (HSWT)",
+        "upcoming_intake_and_deadline_status": "Summer 2027: 2026-11-25 to 2027-01-15; Winter 2027/28: late April to 2027-07-15",
+        "relevance_priority": "P1_core",
+        "university_ranking": {
+          "qs_world_rank": "Not ranked",
+          "qs_chemeng_subject_rank": "Not ranked in subject",
+          "the_world_rank": "Not ranked",
+          "ranking_source_year": "QS World 2027 / QS Subject 2026 / THE 2027"
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,114 @@
+[
+  {
+    "id": "italy-polimi-msc-chemical-engineering",
+    "official_admissions_url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements",
+    "official_program_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/chemical-engineering-1",
+    "program_name": "Chemical Engineering",
+    "reason": "Official Politecnico di Milano Iran country-specific entry requirements mandate: 'Minimum GPA required for the application is 15.5 out of 20... No exception will be made regarding the minimum GPA.' Applicant's AUT BSc GPA is 14.7/20, which is below the strict 15.5/20 cutoff.",
+    "university_name": "Politecnico di Milano"
+  },
+  {
+    "id": "italy-polimi-msc-energy-engineering",
+    "official_admissions_url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements",
+    "official_program_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/energy-engineering-1",
+    "program_name": "Energy Engineering",
+    "reason": "Official Politecnico di Milano Iran country-specific entry requirements mandate: 'Minimum GPA required for the application is 15.5 out of 20... No exception will be made regarding the minimum GPA.' Applicant's AUT BSc GPA is 14.7/20, which is below the strict 15.5/20 cutoff.",
+    "university_name": "Politecnico di Milano"
+  },
+  {
+    "id": "italy-polimi-msc-materials-engineering-nanotechnology",
+    "official_admissions_url": "https://www.polimi.it/en/prospective-students/how-to-apply/admission-to-laurea-magistrale/foreign-qualification/requirements",
+    "official_program_url": "https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/materials-engineering-and-nanotechnology",
+    "program_name": "Materials Engineering and Nanotechnology",
+    "reason": "Official Politecnico di Milano Iran country-specific entry requirements mandate: 'Minimum GPA required for the application is 15.5 out of 20... No exception will be made regarding the minimum GPA.' Applicant's AUT BSc GPA is 14.7/20, which is below the strict 15.5/20 cutoff.",
+    "university_name": "Politecnico di Milano"
+  },
+  {
+    "id": "italy-sapienza-msc-chemical-engineering-innovative-processes-products",
+    "official_admissions_url": "https://www.uniroma1.it/en/en/admissions",
+    "official_program_url": "https://corsidilaurea.uniroma1.it/en/corso/2026/33486",
+    "program_name": "Chemical Engineering (Curriculum: Chemical Engineering for Innovative Processes and Products)",
+    "reason": "Official Sapienza Academic Requirements (academic_requirements_movein_2026-2027_web_20260608.pdf, p. 40) specify 'MINIMUM GPA: 75/100', and the admissions page states 'Only candidates who meet the requirements indicated therein should proceed with the pre-selection application'. Applicant's AUT BSc GPA is 14.7/20 (73.5/100), below the 75/100 minimum.",
+    "university_name": "Sapienza University of Rome"
+  },
+  {
+    "id": "italy-sapienza-msc-nanotechnology-engineering",
+    "official_admissions_url": "https://www.uniroma1.it/en/en/admissions",
+    "official_program_url": "https://corsidilaurea.uniroma1.it/en/corso/2026/33496",
+    "program_name": "Nanotechnology Engineering",
+    "reason": "Official Sapienza Academic Requirements (academic_requirements_movein_2026-2027_web_20260608.pdf, p. 96) specify 'MINIMUM GPA: 75/100', and the admissions page states 'Only candidates who meet the requirements indicated therein should proceed with the pre-selection application'. Applicant's AUT BSc GPA is 14.7/20 (73.5/100), below the 75/100 minimum.",
+    "university_name": "Sapienza University of Rome"
+  },
+  {
+    "id": "italy-unige-msc-sustainable-polymer-process-chemistry-smart",
+    "official_admissions_url": "https://unige.it/en/internazionale/iscrizioni-internazionali/unigeapply",
+    "official_program_url": "https://corsi.unige.it/en/corsi/11950",
+    "program_name": "Sustainable Polymer and Process Chemistry (SMART)",
+    "reason": "Official programme page requires 'a cumulative average above 75' and official UniGeApply FAQ (FAQ_solo_Unigeapply-1.pdf, p. 2) states: 'Minimum CGPA of 75%, means that your vote converted to cents must be equal to or greater than 75 (out of 100, maximum vote)... if you have a lower final grade, related to the Bachelor's degree used as entry qualification, your application will be rejected.' Applicant's AUT BSc GPA is 14.7/20 (73.5%), below 75%.",
+    "university_name": "University of Genoa"
+  },
+  {
+    "id": "italy-unina-msc-chemical-engineering-english-tracks",
+    "official_admissions_url": "https://www.international.unina.it/education/admission-regulation/",
+    "official_program_url": "https://www.dicmapi.unina.it/international-students-and-doctoral-candidates",
+    "program_name": "Chemical Engineering (Curricula: Sustainable Engineering / Product Engineering)",
+    "reason": "Ineligible due to Iran-specific CGPA cutoff: UNINA DICMAPI Application Guidelines for International Students (MSc in Chemical Engineering) explicitly require a CGPA higher than 15.00/20.00 for applicants from Iran, whereas the applicant's GPA is 14.7/20 (AUT).",
+    "university_name": "University of Naples Federico II"
+  },
+  {
+    "id": "italy-unipr-msc-functional-sustainable-materials",
+    "official_admissions_url": "https://apply.unipr.it/",
+    "official_program_url": "https://corsi.unipr.it/en/cdlm-fsm/enrolment-procedures-and-deadlines",
+    "program_name": "Functional and Sustainable Materials",
+    "reason": "2027/28 Non-EU admission call and deadline not yet published as of 2026-12-14. Official portal apply.unipr.it states 'All the information about admission procedure and entry requirements for a.y. 27-28 will be available in a few weeks,' and the course page only lists the 2026/2027 Non-EU intake (2026-01-15 to 2026-04-06).",
+    "university_name": "University of Parma"
+  },
+  {
+    "id": "italy-unipi-msc-materials-nanotechnology",
+    "official_admissions_url": "https://matnano.ing.unipi.it/en/home-en-gb/admission.html",
+    "official_program_url": "https://matnano.ing.unipi.it/en/",
+    "program_name": "Materials and Nanotechnology",
+    "reason": "2027/28 dedicated selection call ('bando') for Non-EU candidates is not yet published as of 2026-12-14. Official program admission page states the 2027/28 call is expected by the end of January 2027 (prior 2026/27 Non-EU deadline was 2026-03-01).",
+    "university_name": "University of Pisa"
+  },
+  {
+    "id": "italy-unisalento-msc-materials-engineering-nanotechnology",
+    "official_admissions_url": "https://international.unisalento.it/admission/the-new-admission-notices-for-international-students",
+    "official_program_url": "https://international.unisalento.it/studying/international-degree-programmes/-/dettaglio/corso/LM76R/materials-engineering-and-nanotechnology",
+    "program_name": "Materials Engineering and Nanotechnology",
+    "reason": "2027/28 Non-EU admission call and deadline not yet published as of 2026-12-14; official international admissions notices and program page only list A.Y. 2026/2027 calls.",
+    "university_name": "University of Salento"
+  },
+  {
+    "id": "italy-unitrento-msc-materials-engineering",
+    "official_admissions_url": "https://corsi.unitn.it/en/materials-engineering/enrollment/admission-non-europeans",
+    "official_program_url": "https://corsi.unitn.it/en/materials-engineering",
+    "program_name": "Materials Engineering",
+    "reason": "2027/28 Non-EU admission call and deadline not yet published as of 2026-12-14; official non-European admission page only publishes the A.Y. 2026/2027 call (which closed 2026-03-04).",
+    "university_name": "University of Trento"
+  },
+  {
+    "id": "italy-units-msc-materials-chemical-engineering-nano-bio-sustainable",
+    "official_admissions_url": "https://portale.units.it/en/node/129",
+    "official_program_url": "https://lauree.units.it/en/0320107302300001",
+    "program_name": "Materials and Chemical Engineering for Nano, Bio, and Sustainable Technologies",
+    "reason": "2027/28 international qualification assessment window is not yet published as of 2026-12-14. Official Degree Seekers page (updated 2026-12-01) states 'Information about the application for the assessment of international students' qualifications for the a.y. 2027-2028 will be online soon.' The 2027-01-29 assessment / 2027-03-31 enrolment dates on the course page are for A.Y. 2026/2027 (whose Non-EU visa/Universitaly cycle closed 2026-11-30).",
+    "university_name": "University of Trieste"
+  },
+  {
+    "id": "ireland-setu-msc-sustainable-energy-engineering",
+    "official_admissions_url": "https://www.setu.ie/international",
+    "official_program_url": "https://www.setu.ie/courses/msc-in-sustainable-energy-engineering",
+    "program_name": "MSc in Sustainable Energy Engineering",
+    "reason": "Official SETU pages (setu.ie) returned HTTP 403 gated by a Cloudflare anti-bot verification challenge (\"Just a moment...\" / \"Performing security verification\") in both HTTP client and browser subagent. Per policy, anti-bot challenges cannot be bypassed and aggregator-only proof is not permitted, so official verification could not be completed.",
+    "university_name": "South East Technological University (SETU)"
+  },
+  {
+    "id": "be-kuleuven-msc-emmnano",
+    "official_admissions_url": "https://www.emm-nano.org/how-to-apply/",
+    "official_program_url": "https://www.emm-nano.org/",
+    "program_name": "Erasmus Mundus Master of Science in Nanoscience and Nanotechnology (EMM-Nano)",
+    "reason": "Excluded due to hard GPA eligibility cutoff: EMM-Nano official admission criteria require 'a GPA (Grade Point Average) of at least 75% of the scale maximum' (equivalent to 15.0/20 on the Iranian 0-20 scale), whereas the applicant's GPA is 14.7/20 (73.5%).",
+    "university_name": "KU Leuven (Coordinator) - Erasmus Mundus Consortium"
+  }
+]

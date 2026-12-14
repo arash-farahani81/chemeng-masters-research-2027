@@ -1,0 +1,229 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://local.workspace/schemas/chemical_engineering_masters_program.schema.json",
+  "title": "Verified English-Taught Chemical & Process Engineering Master's Program Schema",
+  "description": "Strict verification schema for English-taught Master's programs in Chemical Engineering and closely related Process/Biochemical/Polymer/Sustainable Engineering fields in Europe and Canada for an Iranian AUT BSc applicant (14.7/20 GPA). Eligible verified deadlines must satisfy deadline_non_eu >= 2026-12-27.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "university_name",
+    "country",
+    "city",
+    "program_name",
+    "degree_type",
+    "language",
+    "intake",
+    "application_open_date",
+    "deadline_non_eu",
+    "scholarship_deadline",
+    "toefl_overall_min",
+    "toefl_reading_min",
+    "toefl_listening_min",
+    "toefl_speaking_min",
+    "toefl_writing_min",
+    "toefl_notes",
+    "ets_official_required_at_application",
+    "ets_institution_code",
+    "lor_required",
+    "lor_count_and_details",
+    "application_fee_required",
+    "application_fee_amount",
+    "tuition_fee_non_eu",
+    "admission_requirements",
+    "official_program_url",
+    "official_admissions_url",
+    "verification_date",
+    "evidence_snippet",
+    "university_ranking"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 3,
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "description": "Unique canonical slug identifier (e.g., 'ca-waterloo-masc-chemical-engineering')."
+    },
+    "university_name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "country": {
+      "type": "string",
+      "minLength": 2
+    },
+    "city": {
+      "type": "string",
+      "minLength": 2
+    },
+    "program_name": {
+      "type": "string",
+      "minLength": 2
+    },
+    "degree_type": {
+      "type": "string",
+      "minLength": 2
+    },
+    "language": {
+      "type": "string",
+      "minLength": 3,
+      "description": "Must confirm 100% English instruction (e.g., '100% English')."
+    },
+    "intake": {
+      "type": "string",
+      "minLength": 4,
+      "description": "Target intake term and year (e.g., 'Fall 2027', 'Winter 2027', 'Spring/Summer 2027', 'Winter 2028')."
+    },
+    "application_open_date": {
+      "type": "string",
+      "minLength": 2,
+      "description": "YYYY-MM-DD if exact date published, or explicit official statement (e.g., 'Rolling / Already open', 'Not specified')."
+    },
+    "deadline_non_eu": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$",
+      "description": "Exact Non-EU / International application deadline in YYYY-MM-DD format; must be >= CUTOFF_DATE (2026-12-27)."
+    },
+    "scholarship_deadline": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Exact YYYY-MM-DD scholarship deadline if distinct, or 'Same as admission deadline' / 'None / Not specified'."
+    },
+    "toefl_overall_min": {
+      "type": ["integer", "number", "string"],
+      "description": "Minimum total TOEFL iBT score (numeric or explicit note if waived/not specified)."
+    },
+    "toefl_reading_min": {
+      "type": ["integer", "number", "null", "string"],
+      "description": "Minimum TOEFL Reading sub-score, or null / 'No sub-score minimum' when explicitly confirmed."
+    },
+    "toefl_listening_min": {
+      "type": ["integer", "number", "null", "string"],
+      "description": "Minimum TOEFL Listening sub-score, or null / 'No sub-score minimum' when explicitly confirmed."
+    },
+    "toefl_speaking_min": {
+      "type": ["integer", "number", "null", "string"],
+      "description": "Minimum TOEFL Speaking sub-score, or null / 'No sub-score minimum' when explicitly confirmed."
+    },
+    "toefl_writing_min": {
+      "type": ["integer", "number", "null", "string"],
+      "description": "Minimum TOEFL Writing sub-score, or null / 'No sub-score minimum' when explicitly confirmed."
+    },
+    "toefl_notes": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Notes on MyBest Scores, TOEFL iBT Home Edition acceptance, validity window, and explicit confirmation if no sub-scores are required."
+    },
+    "ets_official_required_at_application": {
+      "type": "string",
+      "enum": [
+        "Yes - Must arrive by deadline",
+        "Yes - Must be ordered by deadline",
+        "No - Unofficial PDF upload accepted at application; official ETS required only after admission",
+        "Other - explain"
+      ],
+      "description": "Exact ETS official score reporting rule at initial application stage."
+    },
+    "ets_institution_code": {
+      "type": "string",
+      "minLength": 1,
+      "description": "4-digit ETS institution code (and department code if applicable), or 'Not required / Not published'."
+    },
+    "lor_required": {
+      "type": "string",
+      "enum": ["Yes", "No", "Optional"]
+    },
+    "lor_count_and_details": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Number of letters, academic vs professional acceptance, and submission method (referee link vs applicant upload)."
+    },
+    "application_fee_required": {
+      "type": "string",
+      "enum": ["Yes", "No"]
+    },
+    "application_fee_amount": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Exact fee amount + currency including uni-assist / VPD / portal fees, or '0 EUR / None'."
+    },
+    "tuition_fee_non_eu": {
+      "type": "string",
+      "minLength": 2,
+      "description": "Exact Non-EU tuition per semester/year/total + currency, plus mandatory semester contribution fees if tuition-free."
+    },
+    "admission_requirements": {
+      "type": "object",
+      "additionalProperties": true,
+      "required": [
+        "gpa_cutoff",
+        "iran_specific_cutoff",
+        "ects_or_course_prerequisites",
+        "gre_required",
+        "sop_required",
+        "cv_required",
+        "interview_required",
+        "supervisor_required_before_applying",
+        "application_portal"
+      ],
+      "properties": {
+        "gpa_cutoff": { "type": "string", "minLength": 1 },
+        "iran_specific_cutoff": { "type": "string", "minLength": 1 },
+        "last_2_years_evaluation": { "type": "string" },
+        "ects_or_course_prerequisites": { "type": "string", "minLength": 1 },
+        "gre_required": { "type": "string", "minLength": 1 },
+        "sop_required": { "type": "string", "minLength": 1 },
+        "cv_required": { "type": "string", "minLength": 1 },
+        "interview_required": { "type": "string", "minLength": 1 },
+        "supervisor_required_before_applying": {
+          "type": "string",
+          "enum": ["Yes", "No", "Recommended / Conditional"]
+        },
+        "application_portal": {
+          "type": "string",
+          "minLength": 1,
+          "description": "Portal name (e.g., 'uni-assist + VPD', 'Studielink + Osiris', 'Campus France', 'Universitaly', 'Universityadmissions.se', 'Direct university portal')."
+        },
+        "additional_notes": { "type": "string" }
+      }
+    },
+    "official_program_url": {
+      "type": "string",
+      "pattern": "^https?://.+"
+    },
+    "official_admissions_url": {
+      "type": "string",
+      "pattern": "^https?://.+"
+    },
+    "verification_date": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"
+    },
+    "evidence_snippet": {
+      "type": "object",
+      "required": ["deadline_quote", "toefl_quote", "ets_rule_quote"],
+      "properties": {
+        "deadline_quote": { "type": "string", "minLength": 5 },
+        "toefl_quote": { "type": "string", "minLength": 5 },
+        "ets_rule_quote": { "type": "string", "minLength": 5 }
+      },
+      "description": "Verbatim short quotes from official pages proving deadline, TOEFL score rules, and ETS submission rule."
+    },
+    "university_ranking": {
+      "type": "object",
+      "required": [
+        "qs_world_rank",
+        "qs_chemeng_subject_rank",
+        "the_world_rank",
+        "ranking_source_year"
+      ],
+      "properties": {
+        "qs_world_rank": { "type": "string", "minLength": 1 },
+        "qs_chemeng_subject_rank": { "type": "string", "minLength": 1 },
+        "the_world_rank": { "type": "string", "minLength": 1 },
+        "ranking_source_year": { "type": "string", "minLength": 1 }
+      },
+      "description": "University world and subject rankings."
+    }
+  }
+}
