@@ -1,0 +1,8 @@
+scratch/
+scratch_pages/
+scratch_uk2/
+*.html
+*.txt
+_tmp_*
+fetch_*.py
+scratch_*.py
